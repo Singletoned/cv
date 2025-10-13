@@ -23,7 +23,12 @@ ul {
 }
 section {
   margin: 1em 0 2em;
+}
+section.item {
   page-break-inside: avoid;
+}
+.experience, .skills {
+  page-break-inside: auto;
 }
 blockquote {
   margin: 0;
