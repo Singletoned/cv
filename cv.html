@@ -29,7 +29,12 @@ ul {
 }
 section {
   margin: 1em 0 2em;
+}
+section.item {
   page-break-inside: avoid;
+}
+.experience, .skills {
+  page-break-inside: auto;
 }
 blockquote {
   margin: 0;
@@ -164,7 +169,7 @@ section.item { page-break-inside: avoid; }
       <section class="heading">
         <header>
           <h1>Ed Singleton</h1>
-          <blockquote>Lead Software Engineer, with 17 years experience of highly productive Python development.  Particular expertise in rapid agile prototyping of MVP web apps, code quality/security, testing and leadership.  Security Cleared (SC).  Regular speaker at Python conferences and meetups.  Has given training courses on Python, Git, web security, ML, agile practices.</blockquote>
+          <blockquote>Principle/Lead Software Engineer, with 20 years experience of highly productive Python development.  Particular expertise in rapid agile prototyping of MVP web apps, mentoring developers and data scientists, code quality/security, testing and leadership.  Security Cleared (SC).  Regular speaker at Python conferences and meetups.  Has given training courses on Python, Git, web security, ML, agile practices.</blockquote>
           <div class="contact"><strong>Email: </strong><span class="detail"><a href="mailto:singletoned@gmail.com">singletoned@gmail.com</a></span>
           </div>
           <div class="contact"><strong>Phone: </strong><span class="detail">+44 77 5969 7174</span>
@@ -180,16 +185,33 @@ section.item { page-break-inside: avoid; }
       <section class="experience">
         <h2>Experience</h2>
         <section class="item">
+          <h3>Efficio Consulting</h3>
+          <div><span class="position">Principle Python Engineer</span><span class="startDate">January 2025</span> to 
+<span class="endDate">Current</span>
+          </div>
+          <div><span class="description">Principle Engineer across multiple projects</span>
+          </div>
+          <ul class="highlights">
+            <li>Lead on project to migrate 100s of dbs from MSSQL to Postgres</li>
+            <li>Lead/oversaw 20 other projects</li>
+            <li>Responsible for code quality, mentoring and training consultants</li>
+            <li>Built agentic AI prototyper, to build and deploy apps for non-technical users</li>
+            <li>Trained consultants in effective use of AI</li>
+            <li>Tech Used: Python, Docker, Kubernetes, AWS CDK, GitLab CI, OpenAI/Claude, AWS Lambda & Step Functions</li>
+          </ul>
+        </section>
+        <section class="item">
           <h3>Indeed.com</h3>
           <div><span class="position">Principle Python Engineer</span><span class="startDate">July 2024</span> to 
-<span class="endDate">Current</span>
+<span class="endDate">December 2024</span>
           </div>
           <div><span class="description">Principle Engineer on Indeed Flex</span>
           </div>
           <ul class="highlights">
-            <li>Principle on Python project to rewrite legacy Ruby app in Python</li>
+            <li>Principle on Python project to rewrite legacy Ruby monolith in Python microservices</li>
             <li>Responsible for architecting and implementing async functionality</li>
-            <li>Tech Used: Python, Django, Docker, Kubernetes, Terraform, AWS, GitLab, CI/CD, DataDog</li>
+            <li>Responsible for code quality and mentoring senior developers</li>
+            <li>Tech Used: Python, Django, Docker, Kubernetes, Terraform, AWS, GitLab, CI/CD, memory profiling</li>
           </ul>
         </section>
         <section class="item">
@@ -202,7 +224,6 @@ section.item { page-break-inside: avoid; }
           <ul class="highlights">
             <li>Technical lead across many Python projects</li>
             <li>Lead on formal archival of COVID19 data</li>
-            <li>Primary committer on multiple projects</li>
             <li>Responsible for managing developers, and setting development standards</li>
             <li>Tech Used: Python, Flask, SQLAlchemy, Docker, Kubernetes, Terraform, Splunk, AWS, Azure, CI/CD</li>
           </ul>
@@ -219,16 +240,16 @@ section.item { page-break-inside: avoid; }
           </ul>
         </section>
         <section class="item">
-          <h3>i.AI for Prime Ministers Delivery Group, Cabinet Office</h3>
+          <h3>i.AI - Incubator for Artificial Intelligence, Cabinet Office</h3>
           <div><span class="position">Lead Technologist</span><span class="startDate">April 2022</span> to 
 <span class="endDate">August 2023</span>
           </div>
-          <div><span class="description">Disruptive development inside Government</span>
+          <div><span class="description">Disruptive development in PM's Delivery Group</span>
           </div>
           <ul class="highlights">
             <li>Created and led an internal consultancy that pivoted to become the Government's AI unit</li>
-            <li>Architected, developed and deployed multiple  MVPs</li>
-            <li>Providing architecture and engineering to data scientists doing AI/ML</li>
+            <li>Architected, developed and deployed multiple MVPs</li>
+            <li>Provided architecture and engineering to data scientists doing AI/ML</li>
             <li>Scaled apps to 30 million users, to strict security standards</li>
             <li>Tech used: Python, Django, FastAPI, Docker, React, JavaScript, REST, PostgreSQL, NoSQL, DevOps, scikit-learn, CI/CD, event-sourcing</li>
           </ul>
@@ -245,7 +266,7 @@ section.item { page-break-inside: avoid; }
             <li>Developed ETL pipelines to for incoming data</li>
             <li>Scraped foreign Omicron data and got it onto the PM's desk within hours of asking</li>
             <li>Trained and mentored data scientists in software engineering best practices</li>
-            <li>Tech used: Python, Pandas, Flask, JavaScript, Celery, Redis, Docker, PostgreSQL, NoSQL, Elasticsearch, Kibana, REST, FastAPI, SQLAlchemy, AWS, CI/CD, web-scraping, microservices</li>
+            <li>Tech used: Python, Pandas, Flask, JavaScript, Celery, Redis, Docker, PostgreSQL, NoSQL, Elasticsearch, REST, FastAPI, SQLAlchemy, AWS, Plotly, Matplotlib, Bokeh, Seaborn</li>
           </ul>
         </section>
         <section class="item">
@@ -302,6 +323,7 @@ section.item { page-break-inside: avoid; }
             <li>Architected and developed ETL pipelines for parallel, distributed simulations of the platform against historical data</li>
             <li>Architected and developed market simulator API to imitate market based on historical data</li>
             <li>Led on architecture, quality and mentoring</li>
+            <li>Trained and mentored data scientists in engineering best practice</li>
             <li>Tech used: Python, Docker, Flask, REST, SQLAlchemy, Pandas, Celery, RabbitMQ, PostgreSQL, Redis, Jenkins, AWS, Ansible, Vagrant, CI/CD, microservices, scikit-learn, genetic algorithms, DDD, BDD</li>
           </ul>
         </section>

@@ -6,7 +6,7 @@ basics:
   image: ''
   email: singletoned@gmail.com
   phone: +44 77 5969 7174
-  summary: 'Lead Software Engineer, with 17 years experience of highly productive Python development.  Particular expertise in rapid agile prototyping of MVP web apps, code quality/security, testing and leadership.  Security Cleared (SC).  Regular speaker at Python conferences and meetups.  Has given training courses on Python, Git, web security, ML, agile practices.'
+  summary: 'Principle/Lead Software Engineer, with 20 years experience of highly productive Python development.  Particular expertise in rapid agile prototyping of MVP web apps, mentoring developers and data scientists, code quality/security, testing and leadership.  Security Cleared (SC).  Regular speaker at Python conferences and meetups.  Has given training courses on Python, Git, web security, ML, agile practices.'
   location:
     city: London
     countryCode: UK
@@ -20,16 +20,33 @@ basics:
 
 work:
 
+- name: Efficio Consulting
+  position: Principle Python Engineer
+  location: Remote
+  description: Principle Engineer across multiple projects
+  startDate: 2025-01-05
+  endDate: 
+  summary: ''
+  highlights:
+  - Lead on project to migrate 100s of dbs from MSSQL to Postgres
+  - Lead/oversaw 20 other projects
+  - Responsible for code quality, mentoring and training consultants
+  - Built agentic AI prototyper, to build and deploy apps for non-technical users
+  - Trained consultants in effective use of AI
+  - 'Tech Used: Python, Docker, Kubernetes, AWS CDK, GitLab CI, OpenAI/Claude, AWS Lambda & Step Functions'
+
 - name: Indeed.com
   position: Principle Python Engineer
   location: Remote
   description: Principle Engineer on Indeed Flex
   startDate: 2024-07-18
+  endDate: 2024-12-20
   summary: ''
   highlights:
-  - Principle on Python project to rewrite legacy Ruby app in Python
+  - Principle on Python project to rewrite legacy Ruby monolith in Python microservices
   - Responsible for architecting and implementing async functionality
-  - 'Tech Used: Python, Django, Docker, Kubernetes, Terraform, AWS, GitLab, CI/CD, DataDog'
+  - Responsible for code quality and mentoring senior developers
+  - 'Tech Used: Python, Django, Docker, Kubernetes, Terraform, AWS, GitLab, CI/CD, memory profiling'
 
 - name: UK Health Security Agency
   position: Principle Software Engineer
@@ -41,7 +58,6 @@ work:
   highlights:
   - Technical lead across many Python projects
   - Lead on formal archival of COVID19 data
-  - Primary committer on multiple projects
   - Responsible for managing developers, and setting development standards
   - 'Tech Used: Python, Flask, SQLAlchemy, Docker, Kubernetes, Terraform, Splunk, AWS, Azure, CI/CD'
 
@@ -55,17 +71,17 @@ work:
   highlights:
   - Technical lead on short discovery project to consolidate multiple web scrapers across the organisation
 
-- name: i.AI for Prime Ministers Delivery Group, Cabinet Office
+- name: i.AI - Incubator for Artificial Intelligence, Cabinet Office
   position: Lead Technologist
   location: Westminster, London
-  description: Disruptive development inside Government
+  description: Disruptive development in PM's Delivery Group
   startDate: 2022-04-01
   endDate: 2023-08-31
   summary: ''
   highlights:
   - Created and led an internal consultancy that pivoted to become the Government's AI unit
-  - Architected, developed and deployed multiple  MVPs
-  - Providing architecture and engineering to data scientists doing AI/ML
+  - Architected, developed and deployed multiple MVPs
+  - Provided architecture and engineering to data scientists doing AI/ML
   - Scaled apps to 30 million users, to strict security standards
   - 'Tech used: Python, Django, FastAPI, Docker, React, JavaScript, REST, PostgreSQL, NoSQL, DevOps, scikit-learn, CI/CD, event-sourcing'
 
@@ -81,7 +97,7 @@ work:
   - Developed ETL pipelines to for incoming data
   - Scraped foreign Omicron data and got it onto the PM's desk within hours of asking
   - Trained and mentored data scientists in software engineering best practices
-  - "Tech used: Python, Pandas, Flask, JavaScript, Celery, Redis, Docker, PostgreSQL, NoSQL, Elasticsearch, Kibana, REST, FastAPI, SQLAlchemy, AWS, CI/CD, web-scraping, microservices"
+  - "Tech used: Python, Pandas, Flask, JavaScript, Celery, Redis, Docker, PostgreSQL, NoSQL, Elasticsearch, REST, FastAPI, SQLAlchemy, AWS, Plotly, Matplotlib, Bokeh, Seaborn"
 
 - name: Institute for Apprenticeships
   position: Lead Python Developer
@@ -134,6 +150,7 @@ work:
   - Architected and developed ETL pipelines for parallel, distributed simulations of the platform against historical data
   - Architected and developed market simulator API to imitate market based on historical data
   - Led on architecture, quality and mentoring
+  - Trained and mentored data scientists in engineering best practice
   - "Tech used: Python, Docker, Flask, REST, SQLAlchemy, Pandas, Celery, RabbitMQ, PostgreSQL, Redis, Jenkins, AWS, Ansible, Vagrant, CI/CD, microservices, scikit-learn, genetic algorithms, DDD, BDD"
 
 - name: Digital Catapult
