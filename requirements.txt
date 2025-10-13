@@ -1,3 +1,4 @@
 pyyaml
 pypugjs
 jinja2
+weasyprint
