@@ -1,3 +1,11 @@
+# /// script
+# dependencies = [
+#   "jinja2",
+#   "pyyaml",
+#   "pypugjs",
+# ]
+# ///
+
 import pathlib
 
 import jinja2
