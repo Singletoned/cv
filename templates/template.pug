@@ -45,7 +45,10 @@ html(lang="en")
               span.position {{item.position}}
               span.startDate {{format_date(item.startDate)}}
               |  to 
-              span.endDate {{format_date(item.endDate)}}
+              if item.endDate
+                span.endDate {{format_date(item.endDate)}}
+              else:
+                span.endDate Current
             if item.description:
               div
                 span.description {{item.description}}
