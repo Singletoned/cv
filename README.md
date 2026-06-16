@@ -16,7 +16,7 @@ Build the default root CV:
 just build
 ```
 
-Build a specific variant into `dist/`:
+Build a specific variant into `dist/` as JSON, HTML, PDF, and DOCX:
 
 ```sh
 just build-version general
@@ -27,4 +27,10 @@ Build the default CV and every maintained variant:
 
 ```sh
 just build-all
+```
+
+Build a DOCX from any generated HTML file:
+
+```sh
+just docx dist/general.html dist/general.docx
 ```
