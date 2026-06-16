@@ -8,7 +8,7 @@ Latest default version of my CV is available here:
 Maintained CV source variants live in `versions/`:
 
 - `general.yml` for general software developer and data engineer roles.
-- `mod-technical-lead.yml` for the MOD/Royal Navy technical lead application.
+- `ai-technical-lead.yml` for AI technical lead roles.
 
 Build the default root CV as `Ed_Singleton_CV.json`, `Ed_Singleton_CV.html`, `Ed_Singleton_CV.pdf`, and `Ed_Singleton_CV.docx`:
 
@@ -20,7 +20,7 @@ Build a specific variant into `dist/<version>/` as `Ed_Singleton_CV.json`, `Ed_S
 
 ```sh
 just build-version general
-just build-version mod-technical-lead
+just build-version ai-technical-lead
 ```
 
 Build the default CV and every maintained variant:

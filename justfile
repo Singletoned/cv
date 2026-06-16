@@ -20,4 +20,4 @@ build-version version:
 build-all:
     just build
     just build-version general
-    just build-version mod-technical-lead
+    just build-version ai-technical-lead
