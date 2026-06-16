@@ -9,12 +9,12 @@ build:
 docx input output:
     pandoc {{input}} --from html --to docx --output {{output}}
 
-# Build one named CV version from versions/<version>.yml to dist/<version>.*
+# Build one named CV version from versions/<version>.yml to dist/<version>/Ed_Singleton_CV.*
 build-version version:
-    uv run scripts/yaml-to-json.py versions/{{version}}.yml dist/{{version}}.json
-    uv run scripts/pug-to-html.py versions/{{version}}.yml dist/{{version}}.html
-    uv run scripts/html-to-pdf.py dist/{{version}}.html dist/{{version}}.pdf
-    just docx dist/{{version}}.html dist/{{version}}.docx
+    uv run scripts/yaml-to-json.py versions/{{version}}.yml dist/{{version}}/Ed_Singleton_CV.json
+    uv run scripts/pug-to-html.py versions/{{version}}.yml dist/{{version}}/Ed_Singleton_CV.html
+    uv run scripts/html-to-pdf.py dist/{{version}}/Ed_Singleton_CV.html dist/{{version}}/Ed_Singleton_CV.pdf
+    just docx dist/{{version}}/Ed_Singleton_CV.html dist/{{version}}/Ed_Singleton_CV.docx
 
 # Build every maintained CV version
 build-all:

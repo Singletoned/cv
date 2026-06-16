@@ -16,7 +16,7 @@ Build the default root CV as `Ed_Singleton_CV.json`, `Ed_Singleton_CV.html`, `Ed
 just build
 ```
 
-Build a specific variant into `dist/` as JSON, HTML, PDF, and DOCX:
+Build a specific variant into `dist/<version>/` as `Ed_Singleton_CV.json`, `Ed_Singleton_CV.html`, `Ed_Singleton_CV.pdf`, and `Ed_Singleton_CV.docx`:
 
 ```sh
 just build-version general
@@ -32,5 +32,5 @@ just build-all
 Build a DOCX from any generated HTML file:
 
 ```sh
-just docx dist/general.html dist/general.docx
+just docx dist/general/Ed_Singleton_CV.html dist/general/Ed_Singleton_CV.docx
 ```
