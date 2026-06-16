@@ -1,0 +1,314 @@
+$schema: https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json
+
+basics:
+  name: Ed Singleton
+  label: Principal Software Engineer
+  image: ''
+  email: singletoned@gmail.com
+  phone: +44 77 5969 7174
+  summary: 'Principal/Lead Software Engineer, with 20 years experience of highly productive Python development.  Particular expertise in rapid agile prototyping of MVP web apps, mentoring developers and data scientists, code quality/security, testing and leadership.  Security Cleared (SC).  Regular speaker at Python conferences and meetups.  Has given training courses on Python, Git, web security, ML, agile practices.'
+  location:
+    city: London
+    countryCode: UK
+  profiles:
+  - network: GitHub
+    username: Singletoned
+    url: https://github.com/Singletoned
+  - network: LinkedIn
+    username: Singletoned
+    url: https://www.linkedin.com/in/singletoned/
+
+work:
+
+- name: Efficio Consulting
+  position: Principal Python Engineer
+  location: Remote
+  description: Principal Engineer across multiple projects
+  startDate: 2025-01-05
+  endDate: 
+  summary: ''
+  highlights:
+  - Lead on project to migrate 100s of dbs from MSSQL to Postgres
+  - Lead/oversaw 20 other projects
+  - Responsible for code quality, mentoring and training consultants
+  - Built agentic AI prototyper, to build and deploy apps for non-technical users
+  - Trained consultants in effective use of AI
+  - 'Tech Used: Python, Docker, Kubernetes, AWS CDK, GitLab CI, OpenAI/Claude, AWS Lambda & Step Functions'
+
+- name: Indeed.com
+  position: Principal Python Engineer
+  location: Remote
+  description: Principal Engineer on Indeed Flex
+  startDate: 2024-07-18
+  endDate: 2024-12-20
+  summary: ''
+  highlights:
+  - Principal on Python project to rewrite legacy Ruby monolith in Python microservices
+  - Responsible for architecting and implementing async functionality
+  - Responsible for code quality and mentoring senior developers
+  - 'Tech Used: Python, Django, Docker, Kubernetes, Terraform, AWS, GitLab, CI/CD, memory profiling'
+
+- name: UK Health Security Agency
+  position: Principal Software Engineer
+  location: Remote
+  description: Principal Engineer across many Python projects
+  startDate: 2024-01-03
+  endDate: 2024-05-24
+  summary: ''
+  highlights:
+  - Technical lead across many Python projects
+  - Lead on formal archival of COVID19 data
+  - Responsible for managing developers, and setting development standards
+  - 'Tech Used: Python, Flask, SQLAlchemy, Docker, Kubernetes, Terraform, Splunk, AWS, Azure, CI/CD'
+
+- name: Office for Product Safety and Standards
+  position: Data Architect
+  location: Remote
+  description: Discovery on web scraping project
+  startDate: 2023-11-08
+  endDate: 2024-01-16
+  summary: ''
+  highlights:
+  - Technical lead on short discovery project to consolidate multiple web scrapers across the organisation
+
+- name: i.AI - Incubator for Artificial Intelligence, Cabinet Office
+  position: Lead Technologist
+  location: Westminster, London
+  description: Disruptive development in PM's Delivery Group
+  startDate: 2022-04-01
+  endDate: 2023-08-31
+  summary: ''
+  highlights:
+  - Created and led an internal consultancy that pivoted to become the Government's AI unit
+  - Architected, developed and deployed multiple MVPs
+  - Provided architecture and engineering to data scientists doing AI/ML
+  - Scaled apps to 30 million users, to strict security standards
+  - 'Tech used: Python, Django, FastAPI, Docker, React, JavaScript, REST, PostgreSQL, NoSQL, DevOps, scikit-learn, CI/CD, event-sourcing'
+
+- name: COVID Taskforce, Cabinet Office
+  position: Lead Python Developer
+  location: Westminster, London
+  description: Saving the country, one chart at a time
+  startDate: 2020-11-01
+  endDate: 2022-03-31
+  summary: ''
+  highlights:
+  - Architected and developed a data science platform for data visualisation, ML/AI sandboxes
+  - Developed ETL pipelines to for incoming data
+  - Scraped foreign Omicron data and got it onto the PM's desk within hours of asking
+  - Trained and mentored data scientists in software engineering best practices
+  - "Tech used: Python, Pandas, Flask, JavaScript, Celery, Redis, Docker, PostgreSQL, NoSQL, Elasticsearch, REST, FastAPI, SQLAlchemy, AWS, Plotly, Matplotlib, Bokeh, Seaborn"
+
+- name: Institute for Apprenticeships
+  position: Lead Python Developer
+  location: Victoria, London
+  description: Refactoring a large system built by non-engineers
+  startDate: 2018-11-12
+  endDate: 2020-09-30
+  summary: ''
+  highlights:
+  - Refactored internal data science and ML platform
+  - Trained and mentored data scientists in software engineering best practices
+  - Implemented agile development practices
+  - "Tech used: Python, Pandas, Django, NLTK, Azure, Docker, PostgreSQL, Elasticsearch, Kibana, DevOps, CI/CD"
+
+- name: Boston Consulting Group Digital Ventures / De Beers
+  position: Lead Software Engineer
+  location: Soho, London
+  description: Ethical artisanal diamond mining tracking app
+  startDate: 2017-12-04
+  endDate: 2018-08-03
+  summary: ''
+  highlights:
+  - Architected and built a system for handling asynchronous data from an offline first mobile application deployed to artisanal diamond miners in Africa
+  - Built and supported backend app to receive data, handle buying of diamonds, and put data onto a sister blockchain app
+  - "Tech used: Python, Django, GraphQL, JavaScript, React, Docker, CI/CD, Heroku, Azure, event-sourcing, CI/CD, BDD"
+
+- name: Department of International Trade
+  position: Tech Lead
+  location: Westminster, London
+  description: Integrating data, prototyping websites
+  startDate: 2017-01-23
+  endDate: 2017-10-31
+  summary: ''
+  highlights:
+  - Worked on data collection project; engineering a data transformation and syncing service
+  - Built website to GDS standards, and integrated with data-science platform, and UN Comtrade Data and WorldBank Data
+  - Led on dockerisation of other websites
+  - "Tech used: Python, Docker, Django, Pandas, REST, PostgreSQL, Redis, NoSQL, AWS, data-scraping, CI/CD"
+
+- name: Hitachi Consulting
+  position: Lead Software Engineer
+  location: Maidenhead, Berkshire
+  description: Energy market trading prototype
+  startDate: 2015-11-16
+  endDate: 2016-09-30
+  summary: ''
+  highlights:
+  - Architected and developed a prototype energy trading platform, including algorithmic price predictions and energy balancing
+  - Docker based micro-service deployment
+  - Architected and developed ETL pipelines for parallel, distributed simulations of the platform against historical data
+  - Architected and developed market simulator API to imitate market based on historical data
+  - Led on architecture, quality and mentoring
+  - Trained and mentored data scientists in engineering best practice
+  - "Tech used: Python, Docker, Flask, REST, SQLAlchemy, Pandas, Celery, RabbitMQ, PostgreSQL, Redis, Jenkins, AWS, Ansible, Vagrant, CI/CD, microservices, scikit-learn, genetic algorithms, DDD, BDD"
+
+- name: Digital Catapult
+  location: Kings Cross, London
+  position: Senior Python Developer
+  description: Graph database for copyright licences
+  startDate: 2015-06-17
+  endDate: 2015-11-15
+  highlights:
+  - "Tech used: Python, Tornado, BlazeGraph, RDF, Behave, Flask, Bamboo, Docker, AWS, CI/CD"
+
+- name: Global Radio
+  location: Leicester Square, London
+  position: Senior Python Developer
+  description: Websites for radio stations
+  startDate: 2014-11-11
+  endDate: 2015-06-16
+  highlights:
+  - "Tech used: Python, Django, Docker, MySQL, ElasticSearch, Salt, Puppet, Robot Framework, Selenium, Vagrant, Jenkins, REST"
+
+- name: Streetbees
+  location: City of London, London
+  position: Head of Development
+  description: MVP for human intelligence platform
+  startDate: '2014'
+  endDate: '2014'
+  highlights:
+  - "Tech used: Python, SQLAlchemy, Docker, PostgreSQL, NoSQL, Redis, Celery, AWS, CI/CD"
+
+- name: Believe.in
+  location: Whitechapel, London
+  position: Head of Development
+  description: MVP for charity donation site
+  startDate: '2014'
+  endDate: '2014'
+  highlights:
+  - "Tech used: Python, Django, Memcache, PostgreSQL, Pandas, Stripe, AWS, CI/CD"
+
+- name: Newman Online
+  location: Soho, London
+  position: Senior Python Developer
+  startDate: '2009'
+  endDate: '2014'
+
+- name: Large Blue
+  location: Covent Garden, London
+  position: Technical Director
+  startDate: '2008'
+  endDate: '2009'
+
+- name: Make Your Mark Campaign
+  location: Covent Garden, London
+  position: Web Manager
+  startDate: '2006'
+  endDate: '2008'
+
+- name: Misys
+  location: Wimbledon, London
+  position: Web Manager
+  startDate: '2005'
+  endDate: '2006'
+
+- name: Talent Campaign
+  location: Poplar, London
+  position: Web Manager
+  startDate: '2001'
+  endDate: '2005'
+
+- name: StartPoint
+  location: Stoke-on-Trent
+  position: Web Developer
+  startDate: '1998'
+  endDate: '2001'
+
+
+skills:
+
+- name: Languages
+  level: Master
+  keywords:
+  - Python
+  - SQL
+  - JavaScript
+  - HTML
+  - CSS
+
+- name: Python Web Frameworks
+  level: Master
+  keywords:
+  - Django
+  - FastAPI
+  - Flask
+  - SQLAlchemy
+  - Celery
+
+- name: Cloud and DevOps
+  level: Master
+  keywords:
+  - AWS
+  - AWS CDK
+  - AWS Lambda
+  - Step Functions
+  - Docker
+  - Kubernetes
+  - Terraform
+  - GitLab CI
+  - CI/CD
+  - Git
+  - Emacs
+
+- name: Data Engineering
+  level: Master
+  keywords:
+  - PostgreSQL
+  - Microsoft SQL Server
+  - ETL
+  - Pandas
+  - Elasticsearch
+  - Redis
+  - NoSQL
+
+- name: AI and Machine Learning
+  level: Advanced
+  keywords:
+  - OpenAI API
+  - Claude
+  - Anthropic
+  - LLMs
+  - AI agents
+  - generative AI
+  - scikit-learn
+  - ML platforms
+
+- name: Testing and Quality
+  level: Master
+  keywords:
+  - Code quality
+  - TDD
+  - Unit testing
+  - Integration testing
+  - pytest
+  - BDD
+  - Security
+
+- name: Engineering Leadership
+  level: Master
+  keywords:
+  - Technical leadership
+  - Architecture
+  - Mentoring
+  - Agile delivery
+  - Developer training
+  - Security Clearance
+
+- name: Web Standards
+  level: Master
+  keywords:
+  - Accessibility
+  - Web standards
+  - REST
+  - GraphQL

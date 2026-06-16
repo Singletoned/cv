@@ -1,4 +1,30 @@
-Latest version of my CV is available here:
+Latest default version of my CV is available here:
 
 	PDF: https://github.com/Singletoned/cv/blob/main/cv.pdf
 	HTML: https://github.com/Singletoned/cv/blob/main/cv.html
+
+## Versions
+
+Maintained CV source variants live in `versions/`:
+
+- `general.yml` for general software developer and data engineer roles.
+- `mod-technical-lead.yml` for the MOD/Royal Navy technical lead application.
+
+Build the default root CV:
+
+```sh
+just build
+```
+
+Build a specific variant into `dist/`:
+
+```sh
+just build-version general
+just build-version mod-technical-lead
+```
+
+Build the default CV and every maintained variant:
+
+```sh
+just build-all
+```
