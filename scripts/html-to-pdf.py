@@ -9,8 +9,8 @@ import sys
 from weasyprint import HTML
 
 __here__ = pathlib.Path(__file__).parent
-default_html_input_path = __here__ / ".." / "cv.html"
-default_pdf_output_path = __here__ / ".." / "cv.pdf"
+default_html_input_path = __here__ / ".." / "Ed_Singleton_CV.html"
+default_pdf_output_path = __here__ / ".." / "Ed_Singleton_CV.pdf"
 
 
 def convert_html_to_pdf(html_path, pdf_path):

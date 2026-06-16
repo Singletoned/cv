@@ -1,7 +1,7 @@
 Latest default version of my CV is available here:
 
-	PDF: https://github.com/Singletoned/cv/blob/main/cv.pdf
-	HTML: https://github.com/Singletoned/cv/blob/main/cv.html
+	PDF: https://github.com/Singletoned/cv/blob/main/Ed_Singleton_CV.pdf
+	HTML: https://github.com/Singletoned/cv/blob/main/Ed_Singleton_CV.html
 
 ## Versions
 
@@ -10,7 +10,7 @@ Maintained CV source variants live in `versions/`:
 - `general.yml` for general software developer and data engineer roles.
 - `mod-technical-lead.yml` for the MOD/Royal Navy technical lead application.
 
-Build the default root CV:
+Build the default root CV as `Ed_Singleton_CV.json`, `Ed_Singleton_CV.html`, `Ed_Singleton_CV.pdf`, and `Ed_Singleton_CV.docx`:
 
 ```sh
 just build

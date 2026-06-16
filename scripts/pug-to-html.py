@@ -15,7 +15,7 @@ import yaml
 __here__ = pathlib.Path(__file__).parent
 template_dir = __here__ / ".." / "templates"
 default_cv_data_path = __here__ / ".." / "cv.yml"
-default_cv_output_path = __here__ / ".." / "cv.html"
+default_cv_output_path = __here__ / ".." / "Ed_Singleton_CV.html"
 
 jinja_env = jinja2.Environment(
     loader=jinja2.FileSystemLoader([template_dir]),

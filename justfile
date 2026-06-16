@@ -1,8 +1,9 @@
-# Build the default root CV from cv.yml to cv.json/cv.html/cv.pdf
+# Build the default root CV from cv.yml to Ed_Singleton_CV.*
 build:
-    uv run scripts/yaml-to-json.py cv.yml cv.json
-    uv run scripts/pug-to-html.py cv.yml cv.html
-    uv run scripts/html-to-pdf.py cv.html cv.pdf
+    uv run scripts/yaml-to-json.py cv.yml Ed_Singleton_CV.json
+    uv run scripts/pug-to-html.py cv.yml Ed_Singleton_CV.html
+    uv run scripts/html-to-pdf.py Ed_Singleton_CV.html Ed_Singleton_CV.pdf
+    just docx Ed_Singleton_CV.html Ed_Singleton_CV.docx
 
 # Build a DOCX from an already-built HTML file
 docx input output:

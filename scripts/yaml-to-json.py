@@ -22,6 +22,7 @@ def encode_json_value(value):
 
 
 DEFAULT_INPUT_PATH = pathlib.Path("cv.yml")
+DEFAULT_OUTPUT_PATH = pathlib.Path("Ed_Singleton_CV.json")
 
 
 def yaml_to_json(filepath, json_output_path):
@@ -37,8 +38,6 @@ def yaml_to_json(filepath, json_output_path):
 if __name__ == "__main__":
     filepath = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_INPUT_PATH
     output_path = (
-        pathlib.Path(sys.argv[2])
-        if len(sys.argv) > 2
-        else filepath.with_suffix(".json")
+        pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else DEFAULT_OUTPUT_PATH
     )
     yaml_to_json(filepath, output_path)
