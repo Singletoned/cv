@@ -6,7 +6,7 @@ basics:
   image: ''
   email: singletoned@gmail.com
   phone: +44 77 5969 7174
-  summary: 'Principal/Lead Software Engineer with 20 years experience of highly productive Python development, data engineering, AI-enabled products and secure public-sector delivery. Particular expertise in rapid prototyping of MVP web apps, data platforms, LLM categorisation, AI-assisted analysis, mentoring developers and data scientists, code quality/security, testing and technical leadership. Security Cleared (SC). Regular speaker at Python conferences and meetups. Has given training courses on Python, Git, web security, ML and agile practices.'
+  summary: 'Principal/Lead Software Engineer with 20 years experience of highly productive Python development, data engineering, AI-enabled products and secure public-sector delivery. Particular expertise in rapid prototyping of MVP web apps, data platforms, LLM categorisation, AI-assisted analysis, mentoring developers and data scientists, code quality/security, testing and technical leadership. Active SC clearance held by MOD. Regular speaker at Python conferences and meetups. Has given training courses on Python, Git, web security, ML and agile practices.'
   location:
     city: London
     countryCode: UK
@@ -28,6 +28,7 @@ work:
   endDate: 
   summary: ''
   highlights:
+  - Technical lead on MOD supply chain simulation project using LLMs for classification in a secure DDAP environment
   - Led migration of hundreds of databases from Microsoft SQL Server to PostgreSQL
   - Principal engineer across 20 projects, supporting technical design, code quality and mentoring
   - Built automated AI data analysis and reporting tools, including natural-language data queries
