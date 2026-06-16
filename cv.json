@@ -6,7 +6,7 @@
     "image": "",
     "email": "singletoned@gmail.com",
     "phone": "+44 77 5969 7174",
-    "summary": "Principal/Lead Software Engineer, with 20 years experience of highly productive Python development.  Particular expertise in rapid agile prototyping of MVP web apps, mentoring developers and data scientists, code quality/security, testing and leadership.  Security Cleared (SC).  Regular speaker at Python conferences and meetups.  Has given training courses on Python, Git, web security, ML, agile practices.",
+    "summary": "Principal/Lead Software Engineer with 20 years experience of highly productive Python development, AI technical leadership and secure public-sector delivery. Active SC clearance held by MOD. Particular expertise in AI/ML prototyping, LLM evaluation, data platforms, technical assurance, secure cloud deployment, stakeholder integration, mentoring developers and data scientists, code quality/security, testing and leadership. Set up the UK Government AI incubator in Cabinet Office.",
     "location": {
       "city": "London",
       "countryCode": "UK"
@@ -29,17 +29,18 @@
       "name": "Efficio Consulting",
       "position": "Principal Python Engineer",
       "location": "Remote",
-      "description": "Principal Engineer across multiple projects",
+      "description": "Principal Engineer across MOD and commercial AI/data projects",
       "startDate": "2025-01-05",
       "endDate": null,
       "summary": "",
       "highlights": [
-        "Lead on project to migrate 100s of dbs from MSSQL to Postgres",
-        "Lead/oversaw 20 other projects",
-        "Responsible for code quality, mentoring and training consultants",
-        "Built agentic AI prototyper, to build and deploy apps for non-technical users",
-        "Trained consultants in effective use of AI",
-        "Tech Used: Python, Docker, Kubernetes, AWS CDK, GitLab CI, OpenAI/Claude, AWS Lambda & Step Functions"
+        "Technical lead on MOD supply chain simulation project using LLMs for classification in a secure DDAP environment",
+        "Designed traceable and auditable AI/data workflows for MOD work, including handling of secure data, analyst explainability and confidence scoring",
+        "Led AI governance, prompt engineering and model/tool evaluation for LLM categorisation, AI coding agents and customer data handling",
+        "Principal engineer across 20 projects, supporting technical design, code quality, mentoring and delivery assurance",
+        "Built automated AI data analysis and reporting tools, including natural-language data query tooling for non-technical users",
+        "Trained consultants in Python development, secure AI coding practice and effective use of AI tools",
+        "Tech Used: Python, PySpark, Databricks, GSCIP, Docker, Kubernetes, AWS CDK, GitLab CI, OpenAI API, Claude, AWS Lambda, Step Functions"
       ]
     },
     {
@@ -66,9 +67,10 @@
       "endDate": "2024-05-24",
       "summary": "",
       "highlights": [
-        "Technical lead across many Python projects",
-        "Lead on formal archival of COVID19 data",
-        "Responsible for managing developers, and setting development standards",
+        "Technical lead across many Python projects, integrating stakeholders, product owners, operational users and suppliers",
+        "Led formal archival of more than a terabyte of COVID-19 data, preserving traceability and reproducibility for complex public-health datasets",
+        "Responsible for architecture assurance, supplier technical assurance, code quality standards and acceptance criteria",
+        "Managed developers and set development standards across secure government cloud services",
         "Tech Used: Python, Flask, SQLAlchemy, Docker, Kubernetes, Terraform, Splunk, AWS, Azure, CI/CD"
       ]
     },
@@ -81,7 +83,8 @@
       "endDate": "2024-01-16",
       "summary": "",
       "highlights": [
-        "Technical lead on short discovery project to consolidate multiple web scrapers across the organisation"
+        "Technical lead on discovery project to consolidate multiple web scrapers across the organisation",
+        "Worked with stakeholders, product owners, operational users and suppliers to translate discovery findings into technical direction"
       ]
     },
     {
@@ -93,9 +96,12 @@
       "endDate": "2023-08-31",
       "summary": "",
       "highlights": [
+        "First employee of the UK Government AI incubator, hiring and leading a team of around 10 contractors and permanent staff",
         "Created and led an internal consultancy that pivoted to become the Government's AI unit",
-        "Architected, developed and deployed multiple MVPs",
-        "Provided architecture and engineering to data scientists doing AI/ML",
+        "Architected, developed and deployed rapid MVPs, LLM prototypes, ML projects and data science platforms in secure government environments",
+        "Set engineering standards, delivery patterns, architecture, technical assurance and security practices across the team",
+        "Coordinated with ministers, senior civil servants, senior stakeholders, data scientists and security specialists",
+        "Led AI/ML work on skills and role cataloguing, including explainability and confidence scoring for internal government prototypes",
         "Scaled apps to 30 million users, to strict security standards",
         "Tech used: Python, Django, FastAPI, Docker, React, JavaScript, REST, PostgreSQL, NoSQL, DevOps, scikit-learn, CI/CD, event-sourcing"
       ]
@@ -109,9 +115,11 @@
       "endDate": "2022-03-31",
       "summary": "",
       "highlights": [
-        "Architected and developed a data science platform for data visualisation, ML/AI sandboxes",
-        "Developed ETL pipelines to for incoming data",
+        "Architected and developed a data science platform for data visualisation, decision-support outputs, simulations and ML/AI sandboxes",
+        "Developed ETL pipelines for complex, noisy and sensitive data delivered in varied formats",
+        "Built reproducible workflows for generating data science artifacts including graphs, charts and simulations",
         "Scraped foreign Omicron data and got it onto the PM's desk within hours of asking",
+        "Worked on time-critical analysis for senior operational users where the requested outputs were themselves sensitive",
         "Trained and mentored data scientists in software engineering best practices",
         "Tech used: Python, Pandas, Flask, JavaScript, Celery, Redis, Docker, PostgreSQL, NoSQL, Elasticsearch, REST, FastAPI, SQLAlchemy, AWS, Plotly, Matplotlib, Bokeh, Seaborn"
       ]
@@ -142,6 +150,7 @@
       "highlights": [
         "Architected and built a system for handling asynchronous data from an offline first mobile application deployed to artisanal diamond miners in Africa",
         "Built and supported backend app to receive data, handle buying of diamonds, and put data onto a sister blockchain app",
+        "Supported field deployment patterns for constrained and intermittently connected operational environments",
         "Tech used: Python, Django, GraphQL, JavaScript, React, Docker, CI/CD, Heroku, Azure, event-sourcing, CI/CD, BDD"
       ]
     },
@@ -172,6 +181,7 @@
         "Architected and developed a prototype energy trading platform, including algorithmic price predictions and energy balancing",
         "Docker based micro-service deployment",
         "Architected and developed ETL pipelines for parallel, distributed simulations of the platform against historical data",
+        "Led ML model evaluation and reproducible workflows for time-series simulation and prediction work",
         "Architected and developed market simulator API to imitate market based on historical data",
         "Led on architecture, quality and mentoring",
         "Trained and mentored data scientists in engineering best practice",
@@ -208,6 +218,7 @@
       "startDate": "2014",
       "endDate": "2014",
       "highlights": [
+        "Led development of geospatial human intelligence platform MVP",
         "Tech used: Python, SQLAlchemy, Docker, PostgreSQL, NoSQL, Redis, Celery, AWS, CI/CD"
       ]
     },
@@ -262,7 +273,10 @@
       "location": "Stoke-on-Trent",
       "position": "Web Developer",
       "startDate": "1998",
-      "endDate": "2001"
+      "endDate": "2001",
+      "highlights": [
+        "Built GIS/geospatial web systems"
+      ]
     }
   ],
   "skills": [
@@ -296,9 +310,17 @@
         "AWS CDK",
         "AWS Lambda",
         "Step Functions",
+        "Azure",
         "Docker",
         "Kubernetes",
         "Terraform",
+        "Databricks",
+        "DDAP",
+        "Sovereign cloud",
+        "Secure environments",
+        "Restricted networks",
+        "Offline-first systems",
+        "Field deployment",
         "GitLab CI",
         "CI/CD",
         "Git",
@@ -312,10 +334,15 @@
         "PostgreSQL",
         "Microsoft SQL Server",
         "ETL",
+        "PySpark",
         "Pandas",
         "Elasticsearch",
         "Redis",
-        "NoSQL"
+        "NoSQL",
+        "Data curation",
+        "Reproducible workflows",
+        "Time-series data",
+        "Noisy data"
       ]
     },
     {
@@ -328,6 +355,19 @@
         "LLMs",
         "AI agents",
         "generative AI",
+        "LLM evaluation",
+        "Prompt evaluation",
+        "Prompt engineering",
+        "Model evaluation",
+        "Model validation",
+        "Benchmarking",
+        "Comparative assessment",
+        "ML pipelines",
+        "Confidence scoring",
+        "Explainability",
+        "Human-machine teaming",
+        "Decision support systems",
+        "AI governance",
         "scikit-learn",
         "ML platforms"
       ]
@@ -351,10 +391,20 @@
       "keywords": [
         "Technical leadership",
         "Architecture",
+        "Technical assurance",
+        "Supplier technical assurance",
+        "Architecture assurance",
+        "Technical risk management",
+        "Requirements translation",
+        "Acceptance criteria",
+        "Supplier comparison",
+        "Sprint reviews",
+        "Stakeholder management",
         "Mentoring",
         "Agile delivery",
         "Developer training",
-        "Security Clearance"
+        "Security Clearance",
+        "MOD"
       ]
     },
     {
