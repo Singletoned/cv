@@ -228,29 +228,87 @@ work:
 
 skills:
 
-- name: Software Engineering
+- name: Languages
   level: Master
   keywords:
+  - Python
+  - SQL
+  - JavaScript
+  - HTML
+  - CSS
+
+- name: Python Web Frameworks
+  level: Master
+  keywords:
+  - Django
+  - FastAPI
+  - Flask
+  - SQLAlchemy
+  - Celery
+
+- name: Cloud and DevOps
+  level: Master
+  keywords:
+  - AWS
+  - AWS CDK
+  - AWS Lambda
+  - Step Functions
+  - Docker
+  - Kubernetes
+  - Terraform
+  - GitLab CI
+  - CI/CD
   - Git
   - Emacs
-  - CI/CD
-  - GitHub/Gitlab
-  - Touch typing
 
-- name: Testing
+- name: Data Engineering
   level: Master
   keywords:
+  - PostgreSQL
+  - Microsoft SQL Server
+  - ETL
+  - Pandas
+  - Elasticsearch
+  - Redis
+  - NoSQL
+
+- name: AI and Machine Learning
+  level: Advanced
+  keywords:
+  - OpenAI API
+  - Claude
+  - Anthropic
+  - LLMs
+  - AI agents
+  - generative AI
+  - scikit-learn
+  - ML platforms
+
+- name: Testing and Quality
+  level: Master
+  keywords:
+  - Code quality
   - TDD
   - Unit testing
   - Integration testing
-  - Pytest/nose
+  - pytest
   - BDD
+  - Security
 
-- name: Web Development
+- name: Engineering Leadership
   level: Master
   keywords:
-  - HTML
-  - CSS
-  - JavaScript
+  - Technical leadership
+  - Architecture
+  - Mentoring
+  - Agile delivery
+  - Developer training
+  - Security Clearance
+
+- name: Web Standards
+  level: Master
+  keywords:
   - Accessibility
   - Web standards
+  - REST
+  - GraphQL
