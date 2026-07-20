@@ -5,6 +5,10 @@ build:
     uv run scripts/html-to-pdf.py Ed_Singleton_CV.html Ed_Singleton_CV.pdf
     just docx Ed_Singleton_CV.html Ed_Singleton_CV.docx
 
+# Build the default CV PDF inside the Docker image.
+docker-pdf:
+    UID=$$(id -u) GID=$$(id -g) docker compose run --rm pdf
+
 # Build a DOCX from an already-built HTML file
 docx input output:
     pandoc {{input}} --from html --to docx --output {{output}}

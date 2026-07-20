@@ -17,6 +17,14 @@ Build the default root CV as `Ed_Singleton_CV.json`, `Ed_Singleton_CV.html`, `Ed
 just build
 ```
 
+To build the default PDF without installing WeasyPrint and its system dependencies locally, use Docker:
+
+```sh
+just docker-pdf
+```
+
+This builds the `pdf` Compose image when needed and writes `Ed_Singleton_CV.json`, `Ed_Singleton_CV.html`, and `Ed_Singleton_CV.pdf` to the repository root.
+
 Build a specific variant into `dist/<version>/` as `Ed_Singleton_CV.json`, `Ed_Singleton_CV.html`, `Ed_Singleton_CV.pdf`, and `Ed_Singleton_CV.docx`:
 
 ```sh

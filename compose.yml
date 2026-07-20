@@ -1,0 +1,15 @@
+services:
+  pdf:
+    build:
+      context: .
+    working_dir: /workspace
+    user: "${UID:-1000}:${GID:-1000}"
+    volumes:
+      - .:/workspace
+    command:
+      - sh
+      - -ec
+      - |
+        python scripts/yaml-to-json.py cv.yml Ed_Singleton_CV.json
+        python scripts/pug-to-html.py cv.yml Ed_Singleton_CV.html
+        python scripts/html-to-pdf.py Ed_Singleton_CV.html Ed_Singleton_CV.pdf
