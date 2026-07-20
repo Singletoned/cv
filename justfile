@@ -7,7 +7,7 @@ build:
 
 # Build the default CV PDF inside the Docker image.
 docker-pdf:
-    UID=$$(id -u) GID=$$(id -g) docker compose run --rm pdf
+    UID=$(id -u) GID=$(id -g) docker compose run --rm pdf
 
 # Build a DOCX from an already-built HTML file
 docx input output:
