@@ -1,0 +1,104 @@
+# Skill and technology terms the ATS check looks for in job adverts, one per
+# line, case-insensitive. Add a term whenever an advert uses one this misses.
+# Capitalised names and acronyms are found without being listed here.
+agile
+agentic
+agents
+ai agents
+ai governance
+api design
+apis
+architecture
+asynchronous
+async
+automation
+backend
+big data
+ci/cd
+classification
+cloud
+cloud native
+code review
+computer vision
+containerisation
+containers
+data engineering
+data modelling
+data pipelines
+data platform
+data science
+data quality
+data warehouse
+deep learning
+devops
+devsecops
+distributed systems
+embeddings
+etl
+elt
+evals
+evaluation
+event-driven
+fine-tuning
+frontend
+full stack
+full-stack
+generative ai
+genai
+guardrails
+inference
+infrastructure as code
+integration testing
+large language models
+llm
+llms
+llmops
+machine learning
+microservices
+mlops
+mentoring
+model deployment
+model evaluation
+monitoring
+natural language processing
+nlp
+object-oriented
+observability
+orchestration
+pair programming
+performance tuning
+prompt engineering
+prototyping
+python
+rag
+real-time
+refactoring
+reinforcement learning
+rest
+retrieval-augmented generation
+scalability
+scraping
+security
+semantic search
+serverless
+software architecture
+sql
+stakeholder management
+streaming
+system design
+technical leadership
+test automation
+testing
+tdd
+type hints
+unit testing
+vector database
+vector databases
+vector search
+web scraping
+numpy
+pandas
+pgvector
+pytorch
+scikit-learn
+tensorflow
