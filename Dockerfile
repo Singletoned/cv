@@ -9,6 +9,8 @@ RUN apt-get update \
         libopenjp2-7 \
         libpango-1.0-0 \
         libpangocairo-1.0-0 \
+        pandoc \
+        poppler-utils \
     && rm --recursive --force /var/lib/apt/lists/*
 
 COPY requirements.txt /tmp/requirements.txt

@@ -1,0 +1,62 @@
+# 'government' version: overrides applied on top of base.yml; see README.
+
+basics:
+  label: Principal Software Engineer | Contract, Outside IR35
+  summary: Principal/Lead Software Engineer with 25+ years experience of highly productive Python development, data engineering, AI-enabled products and secure public-sector delivery. Particular expertise in rapid prototyping of MVP web apps, data platforms, LLM categorisation, AI-assisted analysis, mentoring developers and data scientists, code quality/security, testing and technical leadership. Active SC clearance held by MOD. Regular speaker at Python conferences and meetups. Has given training courses on Python, Git, web security, ML and agile practices. Builds and publishes open-source tooling for AI coding agents.
+
+work:
+  Efficio Consulting:
+    description: Technical lead for MOD AI work and the client data platform
+    highlights:
+      - mod
+      - mod_audit
+      - platform
+      - migration
+      - dataset
+      - erp
+      - categorise
+      - principal
+      - training
+      - tech
+  UK Health Security Agency:
+    highlights:
+      - lead
+      - Took a digital service through a GOV.UK Service Standard assessment and into public beta, working to GDS standards
+      - archive
+      - assurance
+      - team
+      - tech
+  i.AI - Incubator for Artificial Intelligence, Cabinet Office:
+    highlights:
+      - first
+      - no10
+      - consultancy
+      - Took a digital service through a GOV.UK Service Standard assessment and into public beta, working to GDS standards
+      - prototypes
+      - standards
+      - ministers
+      - skills
+      - scale
+      - tech
+  COVID Taskforce, Cabinet Office:
+    highlights:
+      - platform
+      - etl
+      - Built services and internal tools to GDS standards in a secure, time-critical Cabinet Office environment
+      - workflows
+      - omicron
+      - sensitive
+      - mentoring
+      - tech
+
+extra_skills:
+
+  - name: Government Delivery
+    level: Master
+    keywords:
+      - GDS standards
+      - GOV.UK Service Standard
+      - Service Standard assessment
+      - Public beta
+      - User-centred services
+      - Secure public-sector delivery

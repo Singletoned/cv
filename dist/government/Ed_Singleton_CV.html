@@ -114,7 +114,7 @@ section h2 {
 .item .position {
   font-weight: 600;
   font-size: 100%;
-  margin: 0.2em 1em 0.2em 0;
+  margin: 0.2em 0;
 }
 
 .item .startDate,
@@ -175,8 +175,14 @@ section h2 {
 }
 
     </style>
-    <style media="print">body { font-size: 12px; }
-section.item { page-break-inside: avoid; }
+    <style media="print">@page { size: A4; margin: 1.5cm 1.5cm; }
+body { font-size: 11px; margin-bottom: 0; }
+#resume { margin: 0; }
+section { margin: 0.8em 0 1em; }
+section h2 { margin: 0 0 0.5em; }
+.item { margin: 0 0 0.5em; padding: 0 0 0.5em; }
+ul.highlights { margin-top: 0.3em; }
+section.experience section.item { page-break-inside: avoid; }
     </style>
     <link href="http://fonts.googleapis.com/css?family=Open+Sans:400,600,700,300" rel="stylesheet" type="text/css">
   </head>
@@ -193,6 +199,8 @@ section.item { page-break-inside: avoid; }
           <div class="contact"><strong>Location: </strong><span class="detail">London, UK</span>
           </div>
           <div class="contact"><strong>Security Clearance: </strong><span class="detail">SC (Security Check), active, held by MOD</span>
+          </div>
+          <div class="contact"><strong>Availability: </strong><span class="detail">Immediate</span>
           </div>
         </header>
         <div class="profile"><strong class="network">GitHub: </strong><span class="url"><a href="https://github.com/Singletoned">https://github.com/Singletoned</a></span>
@@ -215,7 +223,7 @@ section.item { page-break-inside: avoid; }
           <div><span class="description">Technical lead for MOD AI work and the client data platform</span>
           </div>
           <ul class="highlights">
-            <li>Technical lead on MOD supply chain disruption modelling, building supplier networks from international trade data, with LLM classification in a secure DDAP environment</li>
+            <li>Technical lead on MOD supply chain disruption modelling, building supplier networks from international trade data, with LLM classification and embeddings in a secure DDAP environment</li>
             <li>Designed traceable and auditable AI/data workflows for MOD work, including secure data handling, analyst explainability and confidence scoring</li>
             <li>Lead engineer for the client spend-data platform behind Efficio's procurement consulting: a Postgres database per client (~490), feeding analysts, BI dashboards and a cross-client warehouse</li>
             <li>Designed and built the migration of client databases from SQL Server and Redshift to Postgres, with a versioned shared schema, foreign data wrappers, audit trails and batch retry</li>
@@ -224,7 +232,7 @@ section.item { page-break-inside: avoid; }
             <li>Built ML/LLM spend categorisation into a 4-level taxonomy, and a natural-language query tool letting consultants question client data</li>
             <li>Principal engineer across 20+ projects: architecture, migrations, infrastructure as code, data access policy, security review and mentoring</li>
             <li>Trained consultants in Python, secure AI coding practice and effective use of AI coding agents</li>
-            <li>Tech Used: Python, PostgreSQL, SQL Server, Redshift, DuckDB, Parquet, PySpark, Databricks, Playwright, AWS (Lambda, Step Functions, S3, RDS), OpenTofu/Terraform, AWS CDK, Docker, Kubernetes, GitLab CI, OpenAI API, Claude, GSCIP</li>
+            <li>Tech Used: Python, PostgreSQL, SQL Server, Redshift, DuckDB, Parquet, PySpark, Databricks, Playwright, AWS (Lambda, Step Functions, S3, RDS), OpenTofu/Terraform, AWS CDK, Docker, Kubernetes, GSCIP, GitLab CI, OpenAI API, Claude</li>
           </ul>
         </section>
         <section class="item">
@@ -251,11 +259,11 @@ section.item { page-break-inside: avoid; }
           <div><span class="description">Principal Engineer across many Python projects</span>
           </div>
           <ul class="highlights">
-            <li>Technical lead across Python projects, integrating stakeholders, product owners, users and suppliers</li>
+            <li>Technical lead across many Python projects, integrating stakeholders, product owners, operational users and suppliers</li>
             <li>Took a digital service through a GOV.UK Service Standard assessment and into public beta, working to GDS standards</li>
-            <li>Led formal archival of over a terabyte of COVID-19 data, preserving traceability and reproducibility</li>
-            <li>Responsible for architecture assurance, code quality standards and acceptance criteria</li>
-            <li>Managed developers and set standards across secure government cloud services</li>
+            <li>Led formal archival of more than a terabyte of COVID-19 data, preserving traceability and reproducibility for complex public-health datasets</li>
+            <li>Responsible for architecture assurance, supplier technical assurance, code quality standards and acceptance criteria</li>
+            <li>Managed developers and set development standards across secure government cloud services</li>
             <li>Tech Used: Python, Flask, SQLAlchemy, Docker, Kubernetes, Terraform, Splunk, AWS, Azure, CI/CD</li>
           </ul>
         </section>
@@ -282,10 +290,11 @@ section.item { page-break-inside: avoid; }
           </div>
           <ul class="highlights">
             <li>First employee of the UK Government AI incubator, hiring and leading a team of around 10 contractors and permanent staff</li>
+            <li>Reported directly to Director of Data Science at No 10</li>
             <li>Created and led an internal consultancy that pivoted to become the Government's AI unit</li>
-            <li>Architected, developed and deployed rapid MVPs, LLM prototypes, ML projects and data science platforms in secure government environments</li>
             <li>Took a digital service through a GOV.UK Service Standard assessment and into public beta, working to GDS standards</li>
-            <li>Set engineering standards, delivery patterns, architecture and security practices across the team</li>
+            <li>Architected, developed and deployed rapid MVPs, LLM and RAG (retrieval-augmented generation) prototypes, ML projects and data science platforms in secure government environments</li>
+            <li>Set engineering standards, delivery patterns, architecture, technical assurance and security practices across the team</li>
             <li>Coordinated with ministers, senior civil servants, senior stakeholders, data scientists and security specialists</li>
             <li>Led AI/ML work on skills and role cataloguing, including explainability and confidence scoring for internal government prototypes</li>
             <li>Scaled apps to 30 million users, to strict security standards</li>
@@ -302,8 +311,8 @@ section.item { page-break-inside: avoid; }
           </div>
           <ul class="highlights">
             <li>Architected and developed a data science platform for data visualisation, decision-support outputs, simulations and ML/AI sandboxes</li>
-            <li>Built services and internal tools to GDS standards in a secure, time-critical Cabinet Office environment</li>
             <li>Developed ETL pipelines for complex, noisy and sensitive data delivered in varied formats</li>
+            <li>Built services and internal tools to GDS standards in a secure, time-critical Cabinet Office environment</li>
             <li>Built reproducible workflows for generating data science artifacts including graphs, charts and simulations</li>
             <li>Scraped foreign Omicron data and got it onto the PM's desk within hours of asking</li>
             <li>Worked on time-critical analysis for senior operational users where the requested outputs were themselves sensitive</li>
@@ -351,7 +360,7 @@ section.item { page-break-inside: avoid; }
           </div>
           <ul class="highlights">
             <li>Worked on data collection project; engineering a data transformation and syncing service</li>
-            <li>Built website to GDS standards, integrated with a data science platform, UN Comtrade Data and WorldBank Data</li>
+            <li>Built website to GDS standards, and integrated with data-science platform, and UN Comtrade Data and WorldBank Data</li>
             <li>Led on dockerisation of other websites</li>
             <li>Tech used: Python, Docker, Django, Pandas, REST, PostgreSQL, Redis, NoSQL, AWS, data-scraping, CI/CD</li>
           </ul>
@@ -376,196 +385,65 @@ section.item { page-break-inside: avoid; }
           </ul>
         </section>
         <section class="item">
-          <h3>Digital Catapult</h3>
-          <div><span class="position">Senior Python Developer</span> (Contract)
- | <span class="startDate">Jun 2015</span> – 
-<span class="endDate">Nov 2015</span>
-          </div>
-          <div><span class="description">Graph database for copyright licences</span>
-          </div>
-          <ul class="highlights">
-            <li>Tech used: Python, Tornado, BlazeGraph, RDF, Behave, Flask, Bamboo, Docker, AWS, CI/CD</li>
-          </ul>
-        </section>
-        <section class="item">
-          <h3>Global Radio</h3>
-          <div><span class="position">Senior Python Developer</span> (Contract)
- | <span class="startDate">Nov 2014</span> – 
-<span class="endDate">Jun 2015</span>
-          </div>
-          <div><span class="description">Websites for radio stations</span>
-          </div>
-          <ul class="highlights">
-            <li>Tech used: Python, Django, Docker, MySQL, ElasticSearch, Salt, Puppet, Robot Framework, Selenium, Vagrant, Jenkins, REST</li>
-          </ul>
-        </section>
-        <section class="item">
-          <h3>Streetbees</h3>
-          <div><span class="position">Head of Development</span>
- | <span class="startDate">2014</span> – 
-<span class="endDate">2014</span>
-          </div>
-          <div><span class="description">MVP for human intelligence platform</span>
-          </div>
-          <ul class="highlights">
-            <li>Led development of geospatial human intelligence platform MVP</li>
-            <li>Tech used: Python, SQLAlchemy, Docker, PostgreSQL, NoSQL, Redis, Celery, AWS, CI/CD</li>
-          </ul>
-        </section>
-        <section class="item">
-          <h3>Believe.in</h3>
-          <div><span class="position">Head of Development</span>
- | <span class="startDate">2014</span> – 
-<span class="endDate">2014</span>
-          </div>
-          <div><span class="description">MVP for charity donation site</span>
-          </div>
-          <ul class="highlights">
-            <li>Tech used: Python, Django, Memcache, PostgreSQL, Pandas, Stripe, AWS, CI/CD</li>
-          </ul>
-        </section>
-        <section class="item">
-          <h3>Newman Online</h3>
-          <div><span class="position">Senior Python Developer</span>
- | <span class="startDate">2009</span> – 
-<span class="endDate">2014</span>
-          </div>
-          <ul class="highlights">
-          </ul>
-        </section>
-        <section class="item">
-          <h3>Large Blue</h3>
-          <div><span class="position">Technical Director</span>
- | <span class="startDate">2008</span> – 
-<span class="endDate">2009</span>
-          </div>
-          <ul class="highlights">
-          </ul>
-        </section>
-        <section class="item">
-          <h3>Make Your Mark Campaign</h3>
-          <div><span class="position">Web Manager</span>
- | <span class="startDate">2006</span> – 
-<span class="endDate">2008</span>
-          </div>
-          <ul class="highlights">
-          </ul>
-        </section>
-        <section class="item">
-          <h3>Misys</h3>
-          <div><span class="position">Web Manager</span>
- | <span class="startDate">2005</span> – 
-<span class="endDate">2006</span>
-          </div>
-          <ul class="highlights">
-          </ul>
-        </section>
-        <section class="item">
-          <h3>Talent Campaign</h3>
-          <div><span class="position">Web Manager</span>
- | <span class="startDate">2001</span> – 
-<span class="endDate">2005</span>
-          </div>
-          <ul class="highlights">
-          </ul>
-        </section>
-        <section class="item">
-          <h3>StartPoint</h3>
-          <div><span class="position">Web Developer</span>
+          <h3>Earlier career</h3>
+          <div><span class="position">Python developer, head of development and web roles</span>
  | <span class="startDate">1998</span> – 
-<span class="endDate">2001</span>
+<span class="endDate">2015</span>
           </div>
           <ul class="highlights">
-            <li>Built GIS/geospatial web systems</li>
+            <li>Contract Python developer at Digital Catapult (graph database for copyright licences) and Global Radio (radio station websites)</li>
+            <li>Head of Development building MVPs at Streetbees (geospatial human intelligence platform) and Believe.in (charity donations)</li>
+            <li>Senior Python Developer at Newman Online; Technical Director at Large Blue; web roles at Make Your Mark, Misys and Talent Campaign; GIS web systems at StartPoint</li>
+            <li>Tech Used: Python, Django, Flask, Tornado, SQLAlchemy, Celery, PostgreSQL, MySQL, Redis, Elasticsearch, RDF, Docker, AWS, Selenium, Jenkins</li>
           </ul>
         </section>
       </section>
       <section class="projects">
         <h2>Projects</h2>
-        <section class="item">
-          <h3>Chitty</h3>
-          <div><a href="https://github.com/Singletoned/chitty">https://github.com/Singletoned/chitty</a>
-          </div>
-          <p>Markdown-native task tracker for repositories worked on by humans and AI coding agents, with a runner that hands tasks to agents and an MCP server. Python, published on PyPI.</p>
-        </section>
-        <section class="item">
-          <h3>Echonomicon</h3>
-          <p>Removes adverts from podcast episodes by transcribing audio locally (Parakeet on MLX), using LLMs via LiteLLM and OpenRouter to find advert boundaries, and cutting them with crossfades. Python, Playwright.</p>
-        </section>
-        <section class="item">
-          <h3>Mullion</h3>
-          <p>Runs a coding agent in the terminal while showing the conversation in a browser, keeping the working directory, environment and credentials in the user's shell. Python.</p>
-        </section>
-        <section class="item">
-          <h3>Taidy</h3>
-          <div><a href="https://github.com/Singletoned/tAIdy">https://github.com/Singletoned/tAIdy</a>
-          </div>
-          <p>Zero-configuration formatter and linter runner for AI coding agents and developers, choosing an available tool for each language. Python, published on PyPI.</p>
-        </section>
-        <section class="item">
-          <h3>make-mate</h3>
-          <div><a href="https://github.com/Singletoned/make-mate">https://github.com/Singletoned/make-mate</a>
-          </div>
-          <p>Adds task discovery, tab completion and positional arguments to existing Makefiles while staying compatible with plain make. Python, published on PyPI.</p>
-        </section>
-        <section class="item">
-          <h3>Sump</h3>
-          <div><a href="https://github.com/Singletoned/sump">https://github.com/Singletoned/sump</a>
-          </div>
-          <p>Records Python Sentry SDK errors in a local registry so coding agents can collect them during development. Python, published on PyPI.</p>
-        </section>
-        <section class="item">
-          <h3>Circuitry</h3>
-          <p>UK comedy gig finder that scrapes comedians' websites, matches venues and corrections automatically, and publishes a static site, RSS feed and location search. Python, Playwright.</p>
-        </section>
+        <ul class="highlights">
+          <li><strong>Chitty</strong> – Markdown-native task tracker for repositories worked on by humans and AI coding agents, with a runner that hands tasks to agents and an MCP server. Python, published on PyPI.
+ <a href="https://github.com/Singletoned/chitty">https://github.com/Singletoned/chitty</a>
+          </li>
+          <li><strong>Echonomicon</strong> – Removes adverts from podcast episodes by transcribing audio locally (Parakeet on MLX), using LLMs via LiteLLM and OpenRouter to find advert boundaries, and cutting them with crossfades. Python, Playwright.
+
+          </li>
+          <li><strong>Mullion</strong> – Runs a coding agent in the terminal while showing the conversation in a browser, keeping the working directory, environment and credentials in the user's shell. Python.
+
+          </li>
+          <li><strong>Taidy</strong> – Zero-configuration formatter and linter runner for AI coding agents and developers, choosing an available tool for each language. Python, published on PyPI.
+ <a href="https://github.com/Singletoned/tAIdy">https://github.com/Singletoned/tAIdy</a>
+          </li>
+          <li><strong>make-mate</strong> – Adds task discovery, tab completion and positional arguments to existing Makefiles while staying compatible with plain make. Python, published on PyPI.
+ <a href="https://github.com/Singletoned/make-mate">https://github.com/Singletoned/make-mate</a>
+          </li>
+          <li><strong>Sump</strong> – Records Python Sentry SDK errors in a local registry so coding agents can collect them during development. Python, published on PyPI.
+ <a href="https://github.com/Singletoned/sump">https://github.com/Singletoned/sump</a>
+          </li>
+          <li><strong>Circuitry</strong> – UK comedy gig finder that scrapes comedians' websites, matches venues and corrections automatically, and publishes a static site, RSS feed and location search. Python, Playwright.
+
+          </li>
+        </ul>
       </section>
       <section class="skills">
         <h2>Skills</h2>
-        <section class="item">
-          <h3>Languages</h3>
-          <div><span class="keyword">Python</span>, <span class="keyword">SQL</span>, <span class="keyword">JavaScript</span>
-          </div>
-        </section>
-        <section class="item">
-          <h3>Python Frameworks and Tooling</h3>
-          <div><span class="keyword">Django</span>, <span class="keyword">FastAPI</span>, <span class="keyword">Flask</span>, <span class="keyword">SQLAlchemy</span>, <span class="keyword">Celery</span>, <span class="keyword">Pydantic</span>, <span class="keyword">uv</span>, <span class="keyword">Ruff</span>
-          </div>
-        </section>
-        <section class="item">
-          <h3>Cloud and DevOps</h3>
-          <div><span class="keyword">AWS</span>, <span class="keyword">AWS CDK</span>, <span class="keyword">AWS Lambda</span>, <span class="keyword">Step Functions</span>, <span class="keyword">Azure</span>, <span class="keyword">Docker</span>, <span class="keyword">Kubernetes</span>, <span class="keyword">Terraform</span>, <span class="keyword">Databricks</span>, <span class="keyword">Secure environments</span>, <span class="keyword">Offline-first systems</span>, <span class="keyword">Field deployment</span>, <span class="keyword">GitLab CI</span>, <span class="keyword">CI/CD</span>, <span class="keyword">Git</span>, <span class="keyword">AWS S3</span>, <span class="keyword">AWS RDS</span>, <span class="keyword">OpenTofu</span>
-          </div>
-        </section>
-        <section class="item">
-          <h3>Data Engineering</h3>
-          <div><span class="keyword">PostgreSQL</span>, <span class="keyword">Microsoft SQL Server</span>, <span class="keyword">ETL</span>, <span class="keyword">PySpark</span>, <span class="keyword">Pandas</span>, <span class="keyword">Elasticsearch</span>, <span class="keyword">Redis</span>, <span class="keyword">NoSQL</span>, <span class="keyword">Data curation</span>, <span class="keyword">Reproducible workflows</span>, <span class="keyword">Time-series data</span>, <span class="keyword">Noisy data</span>, <span class="keyword">Amazon Redshift</span>, <span class="keyword">DuckDB</span>, <span class="keyword">Parquet</span>, <span class="keyword">Database migration</span>, <span class="keyword">Web scraping</span>
-          </div>
-        </section>
-        <section class="item">
-          <h3>AI and Machine Learning</h3>
-          <div><span class="keyword">OpenAI API</span>, <span class="keyword">Anthropic Claude API</span>, <span class="keyword">Large Language Models (LLMs)</span>, <span class="keyword">AI agents and agentic workflows</span>, <span class="keyword">Generative AI (GenAI)</span>, <span class="keyword">LLM evaluation</span>, <span class="keyword">Prompt evaluation</span>, <span class="keyword">Prompt engineering</span>, <span class="keyword">Model evaluation</span>, <span class="keyword">ML pipelines</span>, <span class="keyword">Confidence scoring</span>, <span class="keyword">Explainability</span>, <span class="keyword">Decision support systems</span>, <span class="keyword">scikit-learn</span>, <span class="keyword">ML platforms</span>, <span class="keyword">Machine Learning (ML)</span>, <span class="keyword">Natural Language Processing (NLP)</span>, <span class="keyword">LLM classification</span>, <span class="keyword">Structured outputs</span>, <span class="keyword">Model Context Protocol (MCP)</span>, <span class="keyword">PydanticAI</span>, <span class="keyword">LiteLLM</span>, <span class="keyword">OpenRouter</span>, <span class="keyword">Ollama (local LLMs)</span>, <span class="keyword">Hugging Face</span>, <span class="keyword">Speech-to-text (Whisper, Parakeet)</span>, <span class="keyword">Claude Code</span>, <span class="keyword">AI coding agents</span>
-          </div>
-        </section>
-        <section class="item">
-          <h3>Testing and Quality</h3>
-          <div><span class="keyword">Code quality</span>, <span class="keyword">TDD</span>, <span class="keyword">Unit testing</span>, <span class="keyword">Integration testing</span>, <span class="keyword">pytest</span>, <span class="keyword">BDD</span>, <span class="keyword">Security</span>, <span class="keyword">Playwright</span>
-          </div>
-        </section>
-        <section class="item">
-          <h3>Engineering Leadership</h3>
-          <div><span class="keyword">Technical leadership</span>, <span class="keyword">Architecture</span>, <span class="keyword">Architecture assurance</span>, <span class="keyword">Requirements translation</span>, <span class="keyword">Acceptance criteria</span>, <span class="keyword">Stakeholder management</span>, <span class="keyword">Mentoring</span>, <span class="keyword">Agile delivery</span>, <span class="keyword">Developer training</span>, <span class="keyword">Security Clearance</span>
-          </div>
-        </section>
-        <section class="item">
-          <h3>Government Delivery</h3>
-          <div><span class="keyword">GDS standards</span>, <span class="keyword">GOV.UK Service Standard</span>, <span class="keyword">Service Standard assessment</span>, <span class="keyword">Public beta</span>, <span class="keyword">User-centred services</span>, <span class="keyword">Secure public-sector delivery</span>
-          </div>
-        </section>
-        <section class="item">
-          <h3>Web Standards</h3>
-          <div><span class="keyword">Accessibility</span>, <span class="keyword">Web standards</span>, <span class="keyword">REST</span>, <span class="keyword">GraphQL</span>
-          </div>
-        </section>
+        <p class="skill-group"><strong>Languages: </strong><span class="keyword">Python</span>, <span class="keyword">SQL</span>, <span class="keyword">JavaScript</span>
+        </p>
+        <p class="skill-group"><strong>Python Frameworks and Tooling: </strong><span class="keyword">Django</span>, <span class="keyword">FastAPI</span>, <span class="keyword">Flask</span>, <span class="keyword">SQLAlchemy</span>, <span class="keyword">Celery</span>, <span class="keyword">Pydantic</span>, <span class="keyword">uv</span>, <span class="keyword">Ruff</span>
+        </p>
+        <p class="skill-group"><strong>Cloud and DevOps: </strong><span class="keyword">AWS</span>, <span class="keyword">AWS CDK</span>, <span class="keyword">AWS Lambda</span>, <span class="keyword">Step Functions</span>, <span class="keyword">Azure</span>, <span class="keyword">Docker</span>, <span class="keyword">Kubernetes</span>, <span class="keyword">Terraform</span>, <span class="keyword">Databricks</span>, <span class="keyword">DDAP</span>, <span class="keyword">Sovereign cloud</span>, <span class="keyword">Secure environments</span>, <span class="keyword">Restricted networks</span>, <span class="keyword">Offline-first systems</span>, <span class="keyword">Field deployment</span>, <span class="keyword">GitLab CI</span>, <span class="keyword">CI/CD</span>, <span class="keyword">Git</span>, <span class="keyword">AWS S3</span>, <span class="keyword">AWS RDS</span>, <span class="keyword">OpenTofu</span>
+        </p>
+        <p class="skill-group"><strong>Data Engineering: </strong><span class="keyword">PostgreSQL</span>, <span class="keyword">Microsoft SQL Server</span>, <span class="keyword">ETL</span>, <span class="keyword">PySpark</span>, <span class="keyword">Pandas</span>, <span class="keyword">Elasticsearch</span>, <span class="keyword">Redis</span>, <span class="keyword">NoSQL</span>, <span class="keyword">Data curation</span>, <span class="keyword">Reproducible workflows</span>, <span class="keyword">Time-series data</span>, <span class="keyword">Noisy data</span>, <span class="keyword">Amazon Redshift</span>, <span class="keyword">DuckDB</span>, <span class="keyword">Parquet</span>, <span class="keyword">Database migration</span>, <span class="keyword">Web scraping</span>
+        </p>
+        <p class="skill-group"><strong>AI and Machine Learning: </strong><span class="keyword">OpenAI API</span>, <span class="keyword">Anthropic Claude API</span>, <span class="keyword">Large Language Models (LLMs)</span>, <span class="keyword">Retrieval-Augmented Generation (RAG)</span>, <span class="keyword">Embeddings</span>, <span class="keyword">AI agents and agentic workflows</span>, <span class="keyword">Generative AI (GenAI)</span>, <span class="keyword">LLM evaluation</span>, <span class="keyword">Prompt evaluation</span>, <span class="keyword">Prompt engineering</span>, <span class="keyword">Model evaluation</span>, <span class="keyword">Model validation</span>, <span class="keyword">Benchmarking</span>, <span class="keyword">Comparative assessment</span>, <span class="keyword">ML pipelines</span>, <span class="keyword">Confidence scoring</span>, <span class="keyword">Explainability</span>, <span class="keyword">Human-machine teaming</span>, <span class="keyword">Decision support systems</span>, <span class="keyword">AI governance</span>, <span class="keyword">scikit-learn</span>, <span class="keyword">ML platforms</span>, <span class="keyword">Machine Learning (ML)</span>, <span class="keyword">Natural Language Processing (NLP)</span>, <span class="keyword">LLM classification</span>, <span class="keyword">Structured outputs</span>, <span class="keyword">Model Context Protocol (MCP)</span>, <span class="keyword">PydanticAI</span>, <span class="keyword">LiteLLM</span>, <span class="keyword">OpenRouter</span>, <span class="keyword">Ollama (local LLMs)</span>, <span class="keyword">Hugging Face</span>, <span class="keyword">Speech-to-text (Whisper, Parakeet)</span>, <span class="keyword">Claude Code</span>, <span class="keyword">AI coding agents</span>
+        </p>
+        <p class="skill-group"><strong>Testing and Quality: </strong><span class="keyword">Code quality</span>, <span class="keyword">TDD</span>, <span class="keyword">Unit testing</span>, <span class="keyword">Integration testing</span>, <span class="keyword">pytest</span>, <span class="keyword">BDD</span>, <span class="keyword">Security</span>, <span class="keyword">Playwright</span>
+        </p>
+        <p class="skill-group"><strong>Engineering Leadership: </strong><span class="keyword">Technical leadership</span>, <span class="keyword">Architecture</span>, <span class="keyword">Technical assurance</span>, <span class="keyword">Supplier technical assurance</span>, <span class="keyword">Architecture assurance</span>, <span class="keyword">Technical risk management</span>, <span class="keyword">Requirements translation</span>, <span class="keyword">Acceptance criteria</span>, <span class="keyword">Supplier comparison</span>, <span class="keyword">Sprint reviews</span>, <span class="keyword">Stakeholder management</span>, <span class="keyword">Mentoring</span>, <span class="keyword">Agile delivery</span>, <span class="keyword">Developer training</span>, <span class="keyword">Security Clearance</span>, <span class="keyword">MOD</span>
+        </p>
+        <p class="skill-group"><strong>Web Standards: </strong><span class="keyword">Accessibility</span>, <span class="keyword">Web standards</span>, <span class="keyword">REST</span>, <span class="keyword">GraphQL</span>
+        </p>
+        <p class="skill-group"><strong>Government Delivery: </strong><span class="keyword">GDS standards</span>, <span class="keyword">GOV.UK Service Standard</span>, <span class="keyword">Service Standard assessment</span>, <span class="keyword">Public beta</span>, <span class="keyword">User-centred services</span>, <span class="keyword">Secure public-sector delivery</span>
+        </p>
       </section>
     </div>
   </body>

@@ -1,56 +1,64 @@
-Latest default version of my CV is available here:
+# Ed Singleton's CV
 
-	PDF: https://github.com/Singletoned/cv/blob/main/Ed_Singleton_CV.pdf
-	HTML: https://github.com/Singletoned/cv/blob/main/Ed_Singleton_CV.html
+Latest default (AI) version of my CV:
+
+- PDF: https://github.com/Singletoned/cv/blob/main/Ed_Singleton_CV.pdf
+- HTML: https://github.com/Singletoned/cv/blob/main/Ed_Singleton_CV.html
 
 ## Versions
 
-Maintained CV source variants live in `versions/`:
+All content lives in `content/`:
 
-- `general.yml` for general software developer and data engineer roles.
-- `government.yml` for general UK government digital and data roles.
-- `ai-technical-lead.yml` for AI technical lead roles.
+- `base.yml`: everything shared by every version, in
+  [JSON Resume](https://jsonresume.org/schema) form.
+- `ai.yml`: AI engineering roles. This is the default, copied to the repo root.
+- `python.yml`: commercial Python development roles.
+- `government.yml`: UK government digital and data roles.
 
-Build the default root CV as `Ed_Singleton_CV.json`, `Ed_Singleton_CV.html`, `Ed_Singleton_CV.pdf`, and `Ed_Singleton_CV.docx`:
+Any other `content/<name>.yml` becomes a new version automatically.
 
-```sh
-just build
-```
+## Building
 
-To build the default PDF without installing WeasyPrint and its system dependencies locally, use Docker:
-
-```sh
-just docker-pdf
-```
-
-This builds the `pdf` Compose image when needed and writes `Ed_Singleton_CV.json`, `Ed_Singleton_CV.html`, and `Ed_Singleton_CV.pdf` to the repository root.
-
-Build a specific variant into `dist/<version>/` as `Ed_Singleton_CV.json`, `Ed_Singleton_CV.html`, `Ed_Singleton_CV.pdf`, and `Ed_Singleton_CV.docx`:
+Builds run in Docker, so the only requirements are Docker and `make` (or
+[`mate`](https://pypi.org/project/make-mate/)):
 
 ```sh
-just build-version general
-just build-version government
-just build-version ai-technical-lead
+make build
 ```
 
-Build the default CV and every maintained variant:
+This writes `dist/<version>/Ed_Singleton_CV.{json,html,pdf,docx}` for every
+version and copies the AI version to the repository root.
+
+To see which terms in a job advert are missing from each CV, save the advert
+as text somewhere in this repository (`tmp/` is ignored by Git) and run:
 
 ```sh
-just build-all
+make ats-check advert=tmp/job.txt
 ```
 
-Build a DOCX from any generated HTML file:
+Missing terms are listed most frequent first. Add terms the check overlooks
+to `scripts/ats_terms.txt`.
 
-```sh
-just docx dist/general/Ed_Singleton_CV.html dist/general/Ed_Singleton_CV.docx
-```
+## Editing content
 
-## Fields beyond JSON Resume
+A version file overrides parts of `base.yml`:
 
-The YAML follows the JSON Resume schema, plus these fields the template renders:
+- `basics`: fields replaced in the header. Each version must set `label`
+  (the headline under the name) and `summary`.
+- `work`: keyed by the job's `name` in `base.yml`. Any field given replaces
+  the base field.
+- `drop_keywords`: skill keywords removed from this version.
+- `extra_skills`: skill groups added to this version.
+
+Bullets that differ between versions are written in `base.yml` as named
+bullets (`name: text`). A version's `highlights` list picks and orders them by
+name; an entry that is not a name is used as literal bullet text. A misspelt
+name, job or keyword stops the build with an error.
+
+Fields beyond JSON Resume that the template renders:
 
 - `basics.clearance`: security clearance line in the header.
-- `basics.availability`: optional availability line in the header.
+- `basics.availability`: availability line in the header.
 - `work[].contract: true`: adds "(Contract)" after the position.
 
-Quote any bullet that contains `: `, or YAML reads it as a key and value.
+Quote any text that contains `: `, or YAML reads it as a key and value.

@@ -8,8 +8,14 @@ html(lang="en")
       {% include 'style.css' %}
 
     style(media='print').
-      body { font-size: 12px; }
-      section.item { page-break-inside: avoid; }
+      @page { size: A4; margin: 1.5cm 1.5cm; }
+      body { font-size: 11px; margin-bottom: 0; }
+      #resume { margin: 0; }
+      section { margin: 0.8em 0 1em; }
+      section h2 { margin: 0 0 0.5em; }
+      .item { margin: 0 0 0.5em; padding: 0 0 0.5em; }
+      ul.highlights { margin-top: 0.3em; }
+      section.experience section.item { page-break-inside: avoid; }
 
     link(href='http://fonts.googleapis.com/css?family=Open+Sans:400,600,700,300' rel='stylesheet' type='text/css')
 
@@ -75,21 +81,21 @@ html(lang="en")
       if projects
         section.projects
           h2 Projects
-          for item in projects
-            section.item
-              h3 {{item.name}}
-              if item.url
-                div
+          ul.highlights
+            for item in projects
+              li
+                strong {{item.name}}
+                |  – {{item.description}}
+                if item.url
+                  |  
                   a(href='{{item.url}}') {{item.url}}
-              p {{item.description}}
 
       section.skills
         h2 Skills
         for item in skills
-          section.item
-            h3 {{item.name}}
-            div
-              for kw in item.keywords
-                span.keyword {{kw}}
-                if not loop.last
-                  | , 
+          p.skill-group
+            strong {{item.name}}: 
+            for kw in item.keywords
+              span.keyword {{kw}}
+              if not loop.last
+                | , 
