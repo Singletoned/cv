@@ -125,8 +125,7 @@ def render_html(cv):
     return env.get_template("template.pug").render(format_date=format_date, **cv)
 
 
-def build_version(name, base):
-    cv = merge(base, load_yaml(CONTENT_DIR / f"{name}.yml"), name)
+def write_version(name, cv):
     out_dir = DIST_DIR / name
     out_dir.mkdir(parents=True)
     stem = out_dir / OUTPUT_STEM
@@ -153,10 +152,12 @@ def main():
     if DEFAULT_VERSION not in names:
         raise ContentError(f"default version {DEFAULT_VERSION!r} not in {names}")
     base = load_yaml(BASE_PATH)
+    # Merge every version before deleting anything, so a content error leaves dist/ intact.
+    cvs = {name: merge(base, load_yaml(CONTENT_DIR / f"{name}.yml"), name) for name in names}
     if DIST_DIR.exists():
         shutil.rmtree(DIST_DIR)
-    for name in names:
-        build_version(name, base)
+    for name, cv in cvs.items():
+        write_version(name, cv)
     for suffix in OUTPUT_SUFFIXES:
         source = DIST_DIR / DEFAULT_VERSION / f"{OUTPUT_STEM}{suffix}"
         shutil.copyfile(source, ROOT / f"{OUTPUT_STEM}{suffix}")
