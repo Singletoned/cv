@@ -27,7 +27,7 @@ def format_date(date_or_string):
     if isinstance(date_or_string, str):
         return date_or_string
     else:
-        return date_or_string.strftime("%B %Y")
+        return date_or_string.strftime("%b %Y")
 
 
 def render(data):

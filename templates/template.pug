@@ -18,7 +18,8 @@ html(lang="en")
       section.heading
         header
           h1 {{basics.name}}
-          blockquote {{basics.summary}}
+          if basics.label
+            .label {{basics.label}}
           .contact
             strong Email: 
             span.detail
@@ -29,12 +30,24 @@ html(lang="en")
           .contact
             strong Location: 
             span.detail {{basics.location.city}}, {{basics.location.countryCode}}
+          if basics.clearance
+            .contact
+              strong Security Clearance: 
+              span.detail {{basics.clearance}}
+          if basics.availability
+            .contact
+              strong Availability: 
+              span.detail {{basics.availability}}
 
         for profile in basics.profiles
           .profile
             strong.network {{profile.network}}: 
             span.url
               a(href='{{profile.url}}') {{profile.url}}
+
+      section.summary
+        h2 Summary
+        p {{basics.summary}}
 
       section.experience
         h2 Experience
@@ -43,19 +56,32 @@ html(lang="en")
             h3 {{item.name}}
             div
               span.position {{item.position}}
-              |  - 
+              if item.contract
+                |  (Contract)
+              |  | 
               span.startDate {{format_date(item.startDate)}}
-              |  to 
+              |  – 
               if item.endDate
                 span.endDate {{format_date(item.endDate)}}
               else:
-                span.endDate Current
+                span.endDate Present
             if item.description:
               div
                 span.description {{item.description}}
             ul.highlights
               for highlight in item.highlights
                 li {{highlight}}
+
+      if projects
+        section.projects
+          h2 Projects
+          for item in projects
+            section.item
+              h3 {{item.name}}
+              if item.url
+                div
+                  a(href='{{item.url}}') {{item.url}}
+              p {{item.description}}
 
       section.skills
         h2 Skills

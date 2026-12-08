@@ -27,7 +27,7 @@ section {
 section.item {
   page-break-inside: avoid;
 }
-.experience, .skills {
+.experience, .projects, .skills {
   page-break-inside: auto;
 }
 blockquote {
@@ -54,6 +54,11 @@ blockquote {
   font-size: 140%;
   margin: 0;
   font-weight: 400;
+}
+
+.heading header .label {
+  font-size: 120%;
+  margin: 0 0 1em;
 }
 
 .heading header .contact .detail {
@@ -150,4 +155,15 @@ section h2 {
   font-size: 140%;
   margin: 0;
   font-weight: 400;
+}
+
+.projects h3 {
+  font-size: 120%;
+  margin: 0;
+  font-weight: 600;
+}
+
+.projects p {
+  margin: 0.2em 0 0;
+  font-size: 90%;
 }
