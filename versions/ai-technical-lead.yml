@@ -2,11 +2,12 @@ $schema: https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schem
 
 basics:
   name: Ed Singleton
-  label: Principal Software Engineer
+  label: Principal Python & AI Engineer | LLMs | Contract, Outside IR35
+  clearance: SC (Security Check), active, held by MOD
   image: ''
   email: singletoned@gmail.com
   phone: +44 77 5969 7174
-  summary: 'Principal/Lead Software Engineer with 20 years experience of highly productive Python development, AI technical leadership and secure public-sector delivery. Active SC clearance held by MOD. Particular expertise in AI/ML prototyping, LLM evaluation, data platforms, technical assurance, secure cloud deployment, stakeholder integration, mentoring developers and data scientists, code quality/security, testing and leadership. Set up the UK Government AI incubator in Cabinet Office.'
+  summary: 'Principal/Lead Software Engineer with 25+ years experience of highly productive Python development, AI technical leadership and secure public-sector delivery. Active SC clearance held by MOD. Particular expertise in AI/ML prototyping, LLM evaluation, data platforms, technical assurance, secure cloud deployment, stakeholder integration, mentoring developers and data scientists, code quality/security, testing and leadership. Set up the UK Government AI incubator in Cabinet Office. Builds and publishes open-source tooling for AI coding agents.'
   location:
     city: London
     countryCode: UK
@@ -22,22 +23,28 @@ work:
 
 - name: Efficio Consulting
   position: Principal Python Engineer
+  contract: true
   location: Remote
-  description: Principal Engineer across MOD and commercial AI/data projects
+  description: Principal engineer for MOD and commercial AI and data work
   startDate: 2025-01-05
   endDate: 
   summary: ''
   highlights:
-  - Technical lead on MOD supply chain simulation project using LLMs for classification in a secure DDAP environment
-  - Designed traceable and auditable AI/data workflows for MOD work, including handling of secure data, analyst explainability and confidence scoring
+  - Technical lead on MOD supply chain disruption modelling, building supplier networks from international trade data, with LLM classification in a secure DDAP environment
+  - Designed traceable and auditable AI/data workflows for MOD work, including secure data handling, analyst explainability and confidence scoring
+  - Built ML/LLM spend categorisation into a 4-level taxonomy, and a natural-language query tool letting consultants question client data
   - Led AI governance, prompt engineering and model/tool evaluation for LLM categorisation, AI coding agents and customer data handling
-  - Principal engineer across 20 projects, supporting technical design, code quality, mentoring and delivery assurance
-  - Built automated AI data analysis and reporting tools, including natural-language data query tooling for non-technical users
-  - Trained consultants in Python development, secure AI coding practice and effective use of AI tools
-  - 'Tech Used: Python, PySpark, Databricks, GSCIP, Docker, Kubernetes, AWS CDK, GitLab CI, OpenAI API, Claude, AWS Lambda, Step Functions'
+  - 'Lead engineer for the client spend-data platform behind Efficio''s procurement consulting: a Postgres database per client (~490), feeding analysts, BI dashboards and a cross-client warehouse'
+  - 'Built and rolled out the cross-client spend dataset replacing a legacy Redshift warehouse: 290+ client databases, 47M+ rows, 99.6% supplier match after enrichment'
+  - Built read-only extraction of invoices and contracts from client ERPs (Coupa, Sage Intacct, Dynamics, Ariba, Unit4, Infor) under strict client IT controls; e.g. 130k documents for one client, covering 92-98% of spend by entity
+  - Designed and built the migration of client databases from SQL Server and Redshift to Postgres, with a versioned shared schema, foreign data wrappers, audit trails and batch retry
+  - 'Principal engineer across 20+ projects: architecture, migrations, infrastructure as code, data access policy, security review and mentoring'
+  - Trained consultants in Python, secure AI coding practice and effective use of AI coding agents
+  - 'Tech Used: Python, PostgreSQL, SQL Server, Redshift, DuckDB, Parquet, PySpark, Databricks, Playwright, AWS (Lambda, Step Functions, S3, RDS), OpenTofu/Terraform, AWS CDK, Docker, Kubernetes, GitLab CI, OpenAI API, Claude, GSCIP'
 
 - name: Indeed.com
   position: Principal Python Engineer
+  contract: true
   location: Remote
   description: Principal Engineer on Indeed Flex
   startDate: 2024-07-18
@@ -51,6 +58,7 @@ work:
 
 - name: UK Health Security Agency
   position: Principal Software Engineer
+  contract: true
   location: Remote
   description: Principal Engineer across many Python projects
   startDate: 2024-01-03
@@ -65,6 +73,7 @@ work:
 
 - name: Office for Product Safety and Standards
   position: Data Architect
+  contract: true
   location: Remote
   description: Discovery on web scraping project
   startDate: 2023-11-08
@@ -76,6 +85,7 @@ work:
 
 - name: i.AI - Incubator for Artificial Intelligence, Cabinet Office
   position: Lead Technologist
+  contract: true
   location: Westminster, London
   description: Disruptive development in PM's Delivery Group
   startDate: 2022-04-01
@@ -93,6 +103,7 @@ work:
 
 - name: COVID Taskforce, Cabinet Office
   position: Lead Python Developer
+  contract: true
   location: Westminster, London
   description: Saving the country, one chart at a time
   startDate: 2020-11-01
@@ -109,6 +120,7 @@ work:
 
 - name: Institute for Apprenticeships
   position: Lead Python Developer
+  contract: true
   location: Victoria, London
   description: Refactoring a large system built by non-engineers
   startDate: 2018-11-12
@@ -122,6 +134,7 @@ work:
 
 - name: Boston Consulting Group Digital Ventures / De Beers
   position: Lead Software Engineer
+  contract: true
   location: Soho, London
   description: Ethical artisanal diamond mining tracking app
   startDate: 2017-12-04
@@ -135,6 +148,7 @@ work:
 
 - name: Department of International Trade
   position: Tech Lead
+  contract: true
   location: Westminster, London
   description: Integrating data, prototyping websites
   startDate: 2017-01-23
@@ -148,6 +162,7 @@ work:
 
 - name: Hitachi Consulting
   position: Lead Software Engineer
+  contract: true
   location: Maidenhead, Berkshire
   description: Energy market trading prototype
   startDate: 2015-11-16
@@ -166,6 +181,7 @@ work:
 - name: Digital Catapult
   location: Kings Cross, London
   position: Senior Python Developer
+  contract: true
   description: Graph database for copyright licences
   startDate: 2015-06-17
   endDate: 2015-11-15
@@ -175,6 +191,7 @@ work:
 - name: Global Radio
   location: Leicester Square, London
   position: Senior Python Developer
+  contract: true
   description: Websites for radio stations
   startDate: 2014-11-11
   endDate: 2015-06-16
@@ -239,6 +256,33 @@ work:
   - Built GIS/geospatial web systems
 
 
+projects:
+
+- name: Chitty
+  url: https://github.com/Singletoned/chitty
+  description: Markdown-native task tracker for repositories worked on by humans and AI coding agents, with a runner that hands tasks to agents and an MCP server. Python, published on PyPI.
+
+- name: Echonomicon
+  description: Removes adverts from podcast episodes by transcribing audio locally (Parakeet on MLX), using LLMs via LiteLLM and OpenRouter to find advert boundaries, and cutting them with crossfades. Python, Playwright.
+
+- name: Mullion
+  description: Runs a coding agent in the terminal while showing the conversation in a browser, keeping the working directory, environment and credentials in the user's shell. Python.
+
+- name: Taidy
+  url: https://github.com/Singletoned/tAIdy
+  description: Zero-configuration formatter and linter runner for AI coding agents and developers, choosing an available tool for each language. Python, published on PyPI.
+
+- name: make-mate
+  url: https://github.com/Singletoned/make-mate
+  description: Adds task discovery, tab completion and positional arguments to existing Makefiles while staying compatible with plain make. Python, published on PyPI.
+
+- name: Sump
+  url: https://github.com/Singletoned/sump
+  description: Records Python Sentry SDK errors in a local registry so coding agents can collect them during development. Python, published on PyPI.
+
+- name: Circuitry
+  description: UK comedy gig finder that scrapes comedians' websites, matches venues and corrections automatically, and publishes a static site, RSS feed and location search. Python, Playwright.
+
 skills:
 
 - name: Languages
@@ -247,10 +291,8 @@ skills:
   - Python
   - SQL
   - JavaScript
-  - HTML
-  - CSS
 
-- name: Python Web Frameworks
+- name: Python Frameworks and Tooling
   level: Master
   keywords:
   - Django
@@ -258,6 +300,9 @@ skills:
   - Flask
   - SQLAlchemy
   - Celery
+  - Pydantic
+  - uv
+  - Ruff
 
 - name: Cloud and DevOps
   level: Master
@@ -280,7 +325,9 @@ skills:
   - GitLab CI
   - CI/CD
   - Git
-  - Emacs
+  - AWS S3
+  - AWS RDS
+  - OpenTofu
 
 - name: Data Engineering
   level: Master
@@ -297,16 +344,20 @@ skills:
   - Reproducible workflows
   - Time-series data
   - Noisy data
+  - Amazon Redshift
+  - DuckDB
+  - Parquet
+  - Database migration
+  - Web scraping
 
 - name: AI and Machine Learning
   level: Advanced
   keywords:
   - OpenAI API
-  - Claude
-  - Anthropic
-  - LLMs
-  - AI agents
-  - generative AI
+  - Anthropic Claude API
+  - Large Language Models (LLMs)
+  - AI agents and agentic workflows
+  - Generative AI (GenAI)
   - LLM evaluation
   - Prompt evaluation
   - Prompt engineering
@@ -322,6 +373,19 @@ skills:
   - AI governance
   - scikit-learn
   - ML platforms
+  - Machine Learning (ML)
+  - Natural Language Processing (NLP)
+  - LLM classification
+  - Structured outputs
+  - Model Context Protocol (MCP)
+  - PydanticAI
+  - LiteLLM
+  - OpenRouter
+  - Ollama (local LLMs)
+  - Hugging Face
+  - Speech-to-text (Whisper, Parakeet)
+  - Claude Code
+  - AI coding agents
 
 - name: Testing and Quality
   level: Master
@@ -333,6 +397,7 @@ skills:
   - pytest
   - BDD
   - Security
+  - Playwright
 
 - name: Engineering Leadership
   level: Master

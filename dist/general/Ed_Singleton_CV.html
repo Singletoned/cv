@@ -33,7 +33,7 @@ section {
 section.item {
   page-break-inside: avoid;
 }
-.experience, .skills {
+.experience, .projects, .skills {
   page-break-inside: auto;
 }
 blockquote {
@@ -60,6 +60,11 @@ blockquote {
   font-size: 140%;
   margin: 0;
   font-weight: 400;
+}
+
+.heading header .label {
+  font-size: 120%;
+  margin: 0 0 1em;
 }
 
 .heading header .contact .detail {
@@ -158,6 +163,17 @@ section h2 {
   font-weight: 400;
 }
 
+.projects h3 {
+  font-size: 120%;
+  margin: 0;
+  font-weight: 600;
+}
+
+.projects p {
+  margin: 0.2em 0 0;
+  font-size: 90%;
+}
+
     </style>
     <style media="print">body { font-size: 12px; }
 section.item { page-break-inside: avoid; }
@@ -169,12 +185,14 @@ section.item { page-break-inside: avoid; }
       <section class="heading">
         <header>
           <h1>Ed Singleton</h1>
-          <blockquote>Principal/Lead Software Engineer with 20 years experience of highly productive Python development, data engineering, AI-enabled products and secure public-sector delivery. Particular expertise in rapid prototyping of MVP web apps, data platforms, LLM categorisation, AI-assisted analysis, mentoring developers and data scientists, code quality/security, testing and technical leadership. Active SC clearance held by MOD. Regular speaker at Python conferences and meetups. Has given training courses on Python, Git, web security, ML and agile practices.</blockquote>
+          <div class="label">Principal Python Engineer | Contract, Outside IR35</div>
           <div class="contact"><strong>Email: </strong><span class="detail"><a href="mailto:singletoned@gmail.com">singletoned@gmail.com</a></span>
           </div>
           <div class="contact"><strong>Phone: </strong><span class="detail">+44 77 5969 7174</span>
           </div>
           <div class="contact"><strong>Location: </strong><span class="detail">London, UK</span>
+          </div>
+          <div class="contact"><strong>Security Clearance: </strong><span class="detail">SC (Security Check), active, held by MOD</span>
           </div>
         </header>
         <div class="profile"><strong class="network">GitHub: </strong><span class="url"><a href="https://github.com/Singletoned">https://github.com/Singletoned</a></span>
@@ -182,29 +200,38 @@ section.item { page-break-inside: avoid; }
         <div class="profile"><strong class="network">LinkedIn: </strong><span class="url"><a href="https://www.linkedin.com/in/singletoned/">https://www.linkedin.com/in/singletoned/</a></span>
         </div>
       </section>
+      <section class="summary">
+        <h2>Summary</h2>
+        <p>Principal/Lead Software Engineer with 25+ years experience of highly productive Python development, data engineering, AI-enabled products and secure public-sector delivery. Particular expertise in rapid prototyping of MVP web apps, data platforms, LLM categorisation, AI-assisted analysis, mentoring developers and data scientists, code quality/security, testing and technical leadership. Active SC clearance held by MOD. Regular speaker at Python conferences and meetups. Has given training courses on Python, Git, web security, ML and agile practices. Builds and publishes open-source tooling for AI coding agents.</p>
+      </section>
       <section class="experience">
         <h2>Experience</h2>
         <section class="item">
           <h3>Efficio Consulting</h3>
-          <div><span class="position">Principal Python Engineer</span> - <span class="startDate">January 2025</span> to 
-<span class="endDate">Current</span>
+          <div><span class="position">Principal Python Engineer</span> (Contract)
+ | <span class="startDate">Jan 2025</span> – 
+<span class="endDate">Present</span>
           </div>
-          <div><span class="description">Principal Engineer across data, AI and software projects</span>
+          <div><span class="description">Lead engineer for client data platform, plus MOD and AI work</span>
           </div>
           <ul class="highlights">
-            <li>Technical lead on MOD supply chain simulation project using LLMs for classification in a secure DDAP environment</li>
-            <li>Led migration of hundreds of databases from Microsoft SQL Server to PostgreSQL</li>
-            <li>Principal engineer across 20 projects, supporting technical design, code quality and mentoring</li>
-            <li>Built automated AI data analysis and reporting tools, including natural-language data queries</li>
-            <li>Led prompt engineering, model/tool evaluation and secure data handling for LLM categorisation</li>
-            <li>Trained consultants in Python development, AI coding best practice and effective use of AI tools</li>
-            <li>Tech Used: Python, PySpark, Databricks, Docker, Kubernetes, AWS CDK, GitLab CI, OpenAI API, Claude, AWS Lambda, Step Functions</li>
+            <li>Lead engineer for the client spend-data platform behind Efficio's procurement consulting: a Postgres database per client (~490), feeding analysts, BI dashboards and a cross-client warehouse</li>
+            <li>Designed and built the migration of client databases from SQL Server and Redshift to Postgres, with a versioned shared schema, foreign data wrappers, audit trails and batch retry</li>
+            <li>Built and rolled out the cross-client spend dataset replacing a legacy Redshift warehouse: 290+ client databases, 47M+ rows, 99.6% supplier match after enrichment</li>
+            <li>Built read-only extraction of invoices and contracts from client ERPs (Coupa, Sage Intacct, Dynamics, Ariba, Unit4, Infor) under strict client IT controls; e.g. 130k documents for one client, covering 92-98% of spend by entity</li>
+            <li>Replaced a SaaS integration platform (Workato) with in-house API extractors for NetSuite and Sage Intacct</li>
+            <li>Technical lead on MOD supply chain disruption modelling, building supplier networks from international trade data, with LLM classification in a secure DDAP environment</li>
+            <li>Built ML/LLM spend categorisation into a 4-level taxonomy, and a natural-language query tool letting consultants question client data</li>
+            <li>Principal engineer across 20+ projects: architecture, migrations, infrastructure as code, data access policy, security review and mentoring</li>
+            <li>Trained consultants in Python, secure AI coding practice and effective use of AI coding agents</li>
+            <li>Tech Used: Python, PostgreSQL, SQL Server, Redshift, DuckDB, Parquet, PySpark, Databricks, Playwright, AWS (Lambda, Step Functions, S3, RDS), OpenTofu/Terraform, AWS CDK, Docker, Kubernetes, GitLab CI, OpenAI API, Claude</li>
           </ul>
         </section>
         <section class="item">
           <h3>Indeed.com</h3>
-          <div><span class="position">Principal Python Engineer</span> - <span class="startDate">July 2024</span> to 
-<span class="endDate">December 2024</span>
+          <div><span class="position">Principal Python Engineer</span> (Contract)
+ | <span class="startDate">Jul 2024</span> – 
+<span class="endDate">Dec 2024</span>
           </div>
           <div><span class="description">Principal Engineer on Indeed Flex</span>
           </div>
@@ -217,7 +244,8 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>UK Health Security Agency</h3>
-          <div><span class="position">Principal Software Engineer</span> - <span class="startDate">January 2024</span> to 
+          <div><span class="position">Principal Software Engineer</span> (Contract)
+ | <span class="startDate">Jan 2024</span> – 
 <span class="endDate">May 2024</span>
           </div>
           <div><span class="description">Principal Engineer across many Python projects</span>
@@ -232,8 +260,9 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Office for Product Safety and Standards</h3>
-          <div><span class="position">Data Architect</span> - <span class="startDate">November 2023</span> to 
-<span class="endDate">January 2024</span>
+          <div><span class="position">Data Architect</span> (Contract)
+ | <span class="startDate">Nov 2023</span> – 
+<span class="endDate">Jan 2024</span>
           </div>
           <div><span class="description">Discovery on web scraping project</span>
           </div>
@@ -244,8 +273,9 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>i.AI - Incubator for Artificial Intelligence, Cabinet Office</h3>
-          <div><span class="position">Lead Technologist</span> - <span class="startDate">April 2022</span> to 
-<span class="endDate">August 2023</span>
+          <div><span class="position">Lead Technologist</span> (Contract)
+ | <span class="startDate">Apr 2022</span> – 
+<span class="endDate">Aug 2023</span>
           </div>
           <div><span class="description">Disruptive development in PM's Delivery Group</span>
           </div>
@@ -262,8 +292,9 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>COVID Taskforce, Cabinet Office</h3>
-          <div><span class="position">Lead Python Developer</span> - <span class="startDate">November 2020</span> to 
-<span class="endDate">March 2022</span>
+          <div><span class="position">Lead Python Developer</span> (Contract)
+ | <span class="startDate">Nov 2020</span> – 
+<span class="endDate">Mar 2022</span>
           </div>
           <div><span class="description">Saving the country, one chart at a time</span>
           </div>
@@ -279,8 +310,9 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Institute for Apprenticeships</h3>
-          <div><span class="position">Lead Python Developer</span> - <span class="startDate">November 2018</span> to 
-<span class="endDate">September 2020</span>
+          <div><span class="position">Lead Python Developer</span> (Contract)
+ | <span class="startDate">Nov 2018</span> – 
+<span class="endDate">Sep 2020</span>
           </div>
           <div><span class="description">Refactoring a large system built by non-engineers</span>
           </div>
@@ -293,8 +325,9 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Boston Consulting Group Digital Ventures / De Beers</h3>
-          <div><span class="position">Lead Software Engineer</span> - <span class="startDate">December 2017</span> to 
-<span class="endDate">August 2018</span>
+          <div><span class="position">Lead Software Engineer</span> (Contract)
+ | <span class="startDate">Dec 2017</span> – 
+<span class="endDate">Aug 2018</span>
           </div>
           <div><span class="description">Ethical artisanal diamond mining tracking app</span>
           </div>
@@ -307,8 +340,9 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Department of International Trade</h3>
-          <div><span class="position">Tech Lead</span> - <span class="startDate">January 2017</span> to 
-<span class="endDate">October 2017</span>
+          <div><span class="position">Tech Lead</span> (Contract)
+ | <span class="startDate">Jan 2017</span> – 
+<span class="endDate">Oct 2017</span>
           </div>
           <div><span class="description">Integrating data, prototyping websites</span>
           </div>
@@ -321,8 +355,9 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Hitachi Consulting</h3>
-          <div><span class="position">Lead Software Engineer</span> - <span class="startDate">November 2015</span> to 
-<span class="endDate">September 2016</span>
+          <div><span class="position">Lead Software Engineer</span> (Contract)
+ | <span class="startDate">Nov 2015</span> – 
+<span class="endDate">Sep 2016</span>
           </div>
           <div><span class="description">Energy market trading prototype</span>
           </div>
@@ -339,8 +374,9 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Digital Catapult</h3>
-          <div><span class="position">Senior Python Developer</span> - <span class="startDate">June 2015</span> to 
-<span class="endDate">November 2015</span>
+          <div><span class="position">Senior Python Developer</span> (Contract)
+ | <span class="startDate">Jun 2015</span> – 
+<span class="endDate">Nov 2015</span>
           </div>
           <div><span class="description">Graph database for copyright licences</span>
           </div>
@@ -350,8 +386,9 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Global Radio</h3>
-          <div><span class="position">Senior Python Developer</span> - <span class="startDate">November 2014</span> to 
-<span class="endDate">June 2015</span>
+          <div><span class="position">Senior Python Developer</span> (Contract)
+ | <span class="startDate">Nov 2014</span> – 
+<span class="endDate">Jun 2015</span>
           </div>
           <div><span class="description">Websites for radio stations</span>
           </div>
@@ -361,7 +398,8 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Streetbees</h3>
-          <div><span class="position">Head of Development</span> - <span class="startDate">2014</span> to 
+          <div><span class="position">Head of Development</span>
+ | <span class="startDate">2014</span> – 
 <span class="endDate">2014</span>
           </div>
           <div><span class="description">MVP for human intelligence platform</span>
@@ -373,7 +411,8 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Believe.in</h3>
-          <div><span class="position">Head of Development</span> - <span class="startDate">2014</span> to 
+          <div><span class="position">Head of Development</span>
+ | <span class="startDate">2014</span> – 
 <span class="endDate">2014</span>
           </div>
           <div><span class="description">MVP for charity donation site</span>
@@ -384,7 +423,8 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Newman Online</h3>
-          <div><span class="position">Senior Python Developer</span> - <span class="startDate">2009</span> to 
+          <div><span class="position">Senior Python Developer</span>
+ | <span class="startDate">2009</span> – 
 <span class="endDate">2014</span>
           </div>
           <ul class="highlights">
@@ -392,7 +432,8 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Large Blue</h3>
-          <div><span class="position">Technical Director</span> - <span class="startDate">2008</span> to 
+          <div><span class="position">Technical Director</span>
+ | <span class="startDate">2008</span> – 
 <span class="endDate">2009</span>
           </div>
           <ul class="highlights">
@@ -400,7 +441,8 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Make Your Mark Campaign</h3>
-          <div><span class="position">Web Manager</span> - <span class="startDate">2006</span> to 
+          <div><span class="position">Web Manager</span>
+ | <span class="startDate">2006</span> – 
 <span class="endDate">2008</span>
           </div>
           <ul class="highlights">
@@ -408,7 +450,8 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Misys</h3>
-          <div><span class="position">Web Manager</span> - <span class="startDate">2005</span> to 
+          <div><span class="position">Web Manager</span>
+ | <span class="startDate">2005</span> – 
 <span class="endDate">2006</span>
           </div>
           <ul class="highlights">
@@ -416,7 +459,8 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>Talent Campaign</h3>
-          <div><span class="position">Web Manager</span> - <span class="startDate">2001</span> to 
+          <div><span class="position">Web Manager</span>
+ | <span class="startDate">2001</span> – 
 <span class="endDate">2005</span>
           </div>
           <ul class="highlights">
@@ -424,7 +468,8 @@ section.item { page-break-inside: avoid; }
         </section>
         <section class="item">
           <h3>StartPoint</h3>
-          <div><span class="position">Web Developer</span> - <span class="startDate">1998</span> to 
+          <div><span class="position">Web Developer</span>
+ | <span class="startDate">1998</span> – 
 <span class="endDate">2001</span>
           </div>
           <ul class="highlights">
@@ -432,36 +477,75 @@ section.item { page-break-inside: avoid; }
           </ul>
         </section>
       </section>
+      <section class="projects">
+        <h2>Projects</h2>
+        <section class="item">
+          <h3>Chitty</h3>
+          <div><a href="https://github.com/Singletoned/chitty">https://github.com/Singletoned/chitty</a>
+          </div>
+          <p>Markdown-native task tracker for repositories worked on by humans and AI coding agents, with a runner that hands tasks to agents and an MCP server. Python, published on PyPI.</p>
+        </section>
+        <section class="item">
+          <h3>Echonomicon</h3>
+          <p>Removes adverts from podcast episodes by transcribing audio locally (Parakeet on MLX), using LLMs via LiteLLM and OpenRouter to find advert boundaries, and cutting them with crossfades. Python, Playwright.</p>
+        </section>
+        <section class="item">
+          <h3>Mullion</h3>
+          <p>Runs a coding agent in the terminal while showing the conversation in a browser, keeping the working directory, environment and credentials in the user's shell. Python.</p>
+        </section>
+        <section class="item">
+          <h3>Taidy</h3>
+          <div><a href="https://github.com/Singletoned/tAIdy">https://github.com/Singletoned/tAIdy</a>
+          </div>
+          <p>Zero-configuration formatter and linter runner for AI coding agents and developers, choosing an available tool for each language. Python, published on PyPI.</p>
+        </section>
+        <section class="item">
+          <h3>make-mate</h3>
+          <div><a href="https://github.com/Singletoned/make-mate">https://github.com/Singletoned/make-mate</a>
+          </div>
+          <p>Adds task discovery, tab completion and positional arguments to existing Makefiles while staying compatible with plain make. Python, published on PyPI.</p>
+        </section>
+        <section class="item">
+          <h3>Sump</h3>
+          <div><a href="https://github.com/Singletoned/sump">https://github.com/Singletoned/sump</a>
+          </div>
+          <p>Records Python Sentry SDK errors in a local registry so coding agents can collect them during development. Python, published on PyPI.</p>
+        </section>
+        <section class="item">
+          <h3>Circuitry</h3>
+          <p>UK comedy gig finder that scrapes comedians' websites, matches venues and corrections automatically, and publishes a static site, RSS feed and location search. Python, Playwright.</p>
+        </section>
+      </section>
       <section class="skills">
         <h2>Skills</h2>
         <section class="item">
           <h3>Languages</h3>
-          <div><span class="keyword">Python</span>, <span class="keyword">SQL</span>, <span class="keyword">JavaScript</span>, <span class="keyword">HTML</span>, <span class="keyword">CSS</span>
+          <div><span class="keyword">Python</span>, <span class="keyword">SQL</span>, <span class="keyword">JavaScript</span>
           </div>
         </section>
         <section class="item">
-          <h3>Python Web Frameworks</h3>
-          <div><span class="keyword">Django</span>, <span class="keyword">FastAPI</span>, <span class="keyword">Flask</span>, <span class="keyword">SQLAlchemy</span>, <span class="keyword">Celery</span>
+          <h3>Python Frameworks and Tooling</h3>
+          <div><span class="keyword">Django</span>, <span class="keyword">FastAPI</span>, <span class="keyword">Flask</span>, <span class="keyword">SQLAlchemy</span>, <span class="keyword">Celery</span>, <span class="keyword">Pydantic</span>, <span class="keyword">uv</span>, <span class="keyword">Ruff</span>
           </div>
         </section>
         <section class="item">
           <h3>Cloud and DevOps</h3>
-          <div><span class="keyword">AWS</span>, <span class="keyword">AWS CDK</span>, <span class="keyword">AWS Lambda</span>, <span class="keyword">Step Functions</span>, <span class="keyword">Azure</span>, <span class="keyword">Docker</span>, <span class="keyword">Kubernetes</span>, <span class="keyword">Terraform</span>, <span class="keyword">Databricks</span>, <span class="keyword">Secure environments</span>, <span class="keyword">Offline-first systems</span>, <span class="keyword">Field deployment</span>, <span class="keyword">GitLab CI</span>, <span class="keyword">CI/CD</span>, <span class="keyword">Git</span>, <span class="keyword">Emacs</span>
+          <div><span class="keyword">AWS</span>, <span class="keyword">AWS CDK</span>, <span class="keyword">AWS Lambda</span>, <span class="keyword">Step Functions</span>, <span class="keyword">Azure</span>, <span class="keyword">Docker</span>, <span class="keyword">Kubernetes</span>, <span class="keyword">Terraform</span>, <span class="keyword">Databricks</span>, <span class="keyword">Secure environments</span>, <span class="keyword">Offline-first systems</span>, <span class="keyword">Field deployment</span>, <span class="keyword">GitLab CI</span>, <span class="keyword">CI/CD</span>, <span class="keyword">Git</span>, <span class="keyword">AWS S3</span>, <span class="keyword">AWS RDS</span>, <span class="keyword">OpenTofu</span>
           </div>
         </section>
         <section class="item">
           <h3>Data Engineering</h3>
-          <div><span class="keyword">PostgreSQL</span>, <span class="keyword">Microsoft SQL Server</span>, <span class="keyword">ETL</span>, <span class="keyword">PySpark</span>, <span class="keyword">Pandas</span>, <span class="keyword">Elasticsearch</span>, <span class="keyword">Redis</span>, <span class="keyword">NoSQL</span>, <span class="keyword">Data curation</span>, <span class="keyword">Reproducible workflows</span>, <span class="keyword">Time-series data</span>, <span class="keyword">Noisy data</span>
+          <div><span class="keyword">PostgreSQL</span>, <span class="keyword">Microsoft SQL Server</span>, <span class="keyword">ETL</span>, <span class="keyword">PySpark</span>, <span class="keyword">Pandas</span>, <span class="keyword">Elasticsearch</span>, <span class="keyword">Redis</span>, <span class="keyword">NoSQL</span>, <span class="keyword">Data curation</span>, <span class="keyword">Reproducible workflows</span>, <span class="keyword">Time-series data</span>, <span class="keyword">Noisy data</span>, <span class="keyword">Amazon Redshift</span>, <span class="keyword">DuckDB</span>, <span class="keyword">Parquet</span>, <span class="keyword">Database migration</span>, <span class="keyword">Web scraping</span>
           </div>
         </section>
         <section class="item">
           <h3>AI and Machine Learning</h3>
-          <div><span class="keyword">OpenAI API</span>, <span class="keyword">Claude</span>, <span class="keyword">Anthropic</span>, <span class="keyword">LLMs</span>, <span class="keyword">AI agents</span>, <span class="keyword">generative AI</span>, <span class="keyword">LLM evaluation</span>, <span class="keyword">Prompt evaluation</span>, <span class="keyword">Prompt engineering</span>, <span class="keyword">Model evaluation</span>, <span class="keyword">ML pipelines</span>, <span class="keyword">Confidence scoring</span>, <span class="keyword">Explainability</span>, <span class="keyword">Decision support systems</span>, <span class="keyword">scikit-learn</span>, <span class="keyword">ML platforms</span>
+          <div><span class="keyword">OpenAI API</span>, <span class="keyword">Anthropic Claude API</span>, <span class="keyword">Large Language Models (LLMs)</span>, <span class="keyword">AI agents and agentic workflows</span>, <span class="keyword">Generative AI (GenAI)</span>, <span class="keyword">LLM evaluation</span>, <span class="keyword">Prompt evaluation</span>, <span class="keyword">Prompt engineering</span>, <span class="keyword">Model evaluation</span>, <span class="keyword">ML pipelines</span>, <span class="keyword">Confidence scoring</span>, <span class="keyword">Explainability</span>, <span class="keyword">Decision support systems</span>, <span class="keyword">scikit-learn</span>, <span class="keyword">ML platforms</span>, <span class="keyword">Machine Learning (ML)</span>, <span class="keyword">Natural Language Processing (NLP)</span>, <span class="keyword">LLM classification</span>, <span class="keyword">Structured outputs</span>, <span class="keyword">Model Context Protocol (MCP)</span>, <span class="keyword">PydanticAI</span>, <span class="keyword">LiteLLM</span>, <span class="keyword">OpenRouter</span>, <span class="keyword">Ollama (local LLMs)</span>, <span class="keyword">Hugging Face</span>, <span class="keyword">Speech-to-text (Whisper, Parakeet)</span>, <span class="keyword">Claude Code</span>, <span class="keyword">AI coding agents</span>
           </div>
         </section>
         <section class="item">
           <h3>Testing and Quality</h3>
-          <div><span class="keyword">Code quality</span>, <span class="keyword">TDD</span>, <span class="keyword">Unit testing</span>, <span class="keyword">Integration testing</span>, <span class="keyword">pytest</span>, <span class="keyword">BDD</span>, <span class="keyword">Security</span>
+          <div><span class="keyword">Code quality</span>, <span class="keyword">TDD</span>, <span class="keyword">Unit testing</span>, <span class="keyword">Integration testing</span>, <span class="keyword">pytest</span>, <span class="keyword">BDD</span>, <span class="keyword">Security</span>, <span class="keyword">Playwright</span>
           </div>
         </section>
         <section class="item">
