@@ -44,3 +44,13 @@ Build a DOCX from any generated HTML file:
 ```sh
 just docx dist/general/Ed_Singleton_CV.html dist/general/Ed_Singleton_CV.docx
 ```
+
+## Fields beyond JSON Resume
+
+The YAML follows the JSON Resume schema, plus these fields the template renders:
+
+- `basics.clearance`: security clearance line in the header.
+- `basics.availability`: optional availability line in the header.
+- `work[].contract: true`: adds "(Contract)" after the position.
+
+Quote any bullet that contains `: `, or YAML reads it as a key and value.
