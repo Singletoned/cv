@@ -8,7 +8,7 @@ basics:
   email: singletoned@gmail.com
   phone: +44 77 5969 7174
   location:
-    city: London
+    city: Worthing
     countryCode: UK
   profiles:
     - network: GitHub
@@ -29,17 +29,17 @@ work:
     startDate: 2025-01-05
     highlights:
       platform: 'Lead engineer for the client spend-data platform behind Efficio''s procurement consulting: a Postgres database per client (~490), feeding analysts, BI dashboards and a cross-client warehouse'
-      migration: Designed and built the migration of client databases from SQL Server and Redshift to Postgres, with a versioned shared schema, foreign data wrappers, audit trails and batch retry
-      dataset: 'Built and rolled out the cross-client spend dataset replacing a legacy Redshift warehouse: 290+ client databases, 47M+ rows, 99.6% supplier match after enrichment'
-      erp: Built read-only extraction of invoices and contracts from client ERPs (Coupa, Sage Intacct, Dynamics, Ariba, Unit4, Infor) under strict client IT controls; e.g. 130k documents for one client, covering 92-98% of spend by entity
-      workato: Replaced a SaaS integration platform (Workato) with in-house API extractors for NetSuite and Sage Intacct
+      migration: Designed and built Python migrator for 200+ client databases from MSSQL to Postgres, with a versioned shared schema, foreign data wrappers, audit trails and batch retry
+      dataset: 'Built and rolled out the cross-client spend data warehouse: 290+ client databases, 47M+ rows'
+      erp: Built Python extraction of invoices and contracts from client ERPs (Coupa, Sage Intacct, Dynamics, Ariba, Unit4, Infor) under strict client IT controls; e.g. 130k documents for one client, covering 92-98% of spend by entity
+      workato: Replaced a SaaS integration platform (Workato) with in-house API extractors saving £30k pa
       mod: Technical lead on MOD supply chain disruption modelling, building supplier networks from international trade data, with LLM classification and embeddings in a secure DDAP environment
       mod_audit: Designed traceable and auditable AI/data workflows for MOD work, including secure data handling, analyst explainability and confidence scoring
-      categorise: Built ML/LLM spend categorisation into a 4-level taxonomy, and a natural-language query tool letting consultants question client data
+      categorise: Built ML/LLM spend categorisation into a 4-level taxonomy, and a natural-language AI query tool letting consultants question client data
       governance: Led AI governance, prompt engineering and model/tool evaluation for LLM categorisation, AI coding agents and customer data handling
       principal: 'Principal engineer across 20+ projects: architecture, migrations, infrastructure as code, data access policy, security review and mentoring'
       training: Trained consultants in Python, secure AI coding practice and effective use of AI coding agents
-      tech: 'Tech Used: Python, PostgreSQL, SQL Server, Redshift, DuckDB, Parquet, PySpark, Databricks, Playwright, AWS (Lambda, Step Functions, S3, RDS), OpenTofu/Terraform, AWS CDK, Docker, Kubernetes, GSCIP, GitLab CI, OpenAI API, Claude'
+      tech: 'Tech Used: Python, PostgreSQL, SQL Server, Redshift, DuckDB, Parquet, PySpark, Databricks, Playwright, AWS (Lambda, Step Functions, S3, RDS), OpenTofu/Terraform, AWS CDK, Docker, Kubernetes, GitLab CI, OpenAI API, Claude'
 
   - name: Indeed.com
     position: Principal Python Engineer

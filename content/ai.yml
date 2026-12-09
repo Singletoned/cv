@@ -1,7 +1,7 @@
 # 'ai' version: overrides applied on top of base.yml; see README.
 
 basics:
-  label: Principal Python & AI Engineer | LLMs | Contract, Outside IR35
+  label: Principal Python & AI Engineer | Contract, Outside IR35
   summary: Principal/Lead Software Engineer with 25+ years experience of highly productive Python development, AI technical leadership and secure public-sector delivery. Active SC clearance held by MOD. Particular expertise in AI/ML prototyping, LLM evaluation, data platforms, technical assurance, secure cloud deployment, stakeholder integration, mentoring developers and data scientists, code quality/security, testing and leadership. Set up the UK Government AI incubator in Cabinet Office. Builds and publishes open-source tooling for AI coding agents.
 
 work:
