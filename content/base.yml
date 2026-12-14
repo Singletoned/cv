@@ -36,7 +36,7 @@ work:
       mod: Technical lead on MOD supply chain disruption modelling, building supplier networks from international trade data, with LLM classification, embeddings and RAG in a secure DDAP environment
       mod_audit: Designed traceable and auditable AI/data workflows for MOD work, including secure data handling, analyst explainability and confidence scoring
       categorise: Built ML/LLM spend categorisation into a 4-level taxonomy, and a natural-language AI query tool (RAG) letting consultants question client data
-      mcp: 'Built an MCP server letting colleagues query client spend databases in plain English through Claude: read-only replica and transactions, query timeouts and row limits, installed with one command from the private PyPI'
+      mcp: 'Built an MCP server empowering consultants to query read-only replicas of client spend databases in plain English through Codex/Claude: installed with one command from the private PyPI'
       governance: Led AI governance, prompt engineering and model/tool evaluation for LLM categorisation, AI coding agents and customer data handling
       principal: 'Principal engineer across 20+ projects: architecture, migrations, infrastructure as code, data access policy, security review and mentoring'
       training: Trained consultants in Python, secure AI coding practice and effective use of AI coding agents
