@@ -41,6 +41,7 @@
         "Replaced a SaaS integration platform (Workato) with in-house API extractors saving \u00a330k pa",
         "Technical lead on MOD supply chain disruption modelling, building supplier networks from international trade data, with LLM classification, embeddings and RAG in a secure DDAP environment",
         "Built ML/LLM spend categorisation into a 4-level taxonomy, and a natural-language AI query tool (RAG) letting consultants question client data",
+        "Built an MCP server letting colleagues query client spend databases in plain English through Claude: read-only replica and transactions, query timeouts and row limits, installed with one command from the private PyPI",
         "Principal engineer across 20+ projects: architecture, migrations, infrastructure as code, data access policy, security review and mentoring",
         "Trained consultants in Python, secure AI coding practice and effective use of AI coding agents",
         "Tech Used: Python, PostgreSQL, SQL Server, Redshift, DuckDB, Parquet, PySpark, Databricks, Playwright, AWS (Lambda, Step Functions, S3, RDS), OpenTofu/Terraform, AWS CDK, Docker, Kubernetes, GitLab CI, OpenAI API, Claude"

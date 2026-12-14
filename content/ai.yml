@@ -11,6 +11,7 @@ work:
       - mod
       - mod_audit
       - categorise
+      - mcp
       - governance
       - platform
       - dataset

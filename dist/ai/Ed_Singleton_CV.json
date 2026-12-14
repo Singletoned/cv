@@ -37,6 +37,7 @@
         "Technical lead on MOD supply chain disruption modelling, building supplier networks from international trade data, with LLM classification, embeddings and RAG in a secure DDAP environment",
         "Designed traceable and auditable AI/data workflows for MOD work, including secure data handling, analyst explainability and confidence scoring",
         "Built ML/LLM spend categorisation into a 4-level taxonomy, and a natural-language AI query tool (RAG) letting consultants question client data",
+        "Built an MCP server letting colleagues query client spend databases in plain English through Claude: read-only replica and transactions, query timeouts and row limits, installed with one command from the private PyPI",
         "Led AI governance, prompt engineering and model/tool evaluation for LLM categorisation, AI coding agents and customer data handling",
         "Lead engineer for the client spend-data platform behind Efficio's procurement consulting: a Postgres database per client (~490), feeding analysts, BI dashboards and a cross-client warehouse",
         "Built and rolled out the cross-client spend data warehouse: 290+ client databases, 47M+ rows",
