@@ -39,6 +39,18 @@ make ats-check advert=tmp/job.txt
 Missing terms are listed most frequent first. Add terms the check overlooks
 to `scripts/ats_terms.txt`.
 
+To copy the committed CVs to another folder (such as a synced cloud folder),
+set `CV_EXPORT_DIR` in `.env` (ignored by Git), for example
+`CV_EXPORT_DIR=/Users/me/cloud/CV`, and run:
+
+```sh
+make export
+```
+
+Each version goes in its own subfolder as `Ed-Singleton-CV-<date>.{docx,html,pdf}`,
+replacing the previous copies. The date is when that version was last
+committed, so commit the build first.
+
 ## Editing content
 
 A version file overrides parts of `base.yml`:
