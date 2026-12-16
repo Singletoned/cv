@@ -11,3 +11,6 @@ Read `README.md` first: it explains the content layout and override rules.
 - Check a built CV as an applicant tracking system would read it with
   `pdftotext dist/<version>/Ed_Singleton_CV.pdf -`, and against an advert with
   `make ats-check advert=<file>`.
+- If `private/background.md` exists, read it: it holds Ed's own notes on
+  experience and preferences not yet on the CV. It is gitignored because this
+  repository is public; never commit or quote it publicly.
